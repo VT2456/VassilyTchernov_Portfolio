@@ -1,0 +1,3610 @@
+Package: gz-fortress
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-fortress
+Version: 1.0.3-2~jammy
+Depends: ignition-fortress
+Filename: pool/main/i/ignition-fortress/gz-fortress_1.0.3-2~jammy_all.deb
+SHA512: 6505a6616892d5d8ff668fac915da2c37d07a44c8ee1eb422f6cf2c370a8bb475c8cca3918e6966dd8e2aa49ca409033a9f60440ca177f4685a37114098b6f7b
+Size: 1504
+SHA256: 83a18fa719679554ea15c5f3f695b531db5c27e542d7cb606c11299c93fe6983
+SHA1: 52259c575b24308497ba1e1d507a2ff774dc6842
+MD5sum: aa9e205cbc17f1fc227810ebc49b7d52
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: gz-tools
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-tools
+Version: 1.5.0-1~jammy
+Depends: ignition-tools
+Filename: pool/main/i/ignition-tools/gz-tools_1.5.0-1~jammy_all.deb
+SHA512: 0c00bea142017587b3931bec61141b6191471fd847a36d48824965780fd128131e99197033cad11c836825107fe5f8553d25ef3bdb9d4c78df77bf0b3861616f
+Size: 1508
+SHA256: 3288588eb2aae5a222dfb543910d2f1b973963e1628becef311ca2dfa662b920
+SHA1: 7fe5b153c655d9804e64b4218abd5c17b91268b7
+MD5sum: ba9c11322961c2440fa2f95d600c3fc8
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: gz-transport11-cli
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-transport11
+Version: 11.4.2-1~jammy
+Depends: ignition-transport11-cli (= 11.4.2-1~jammy)
+Filename: pool/main/i/ignition-transport11/gz-transport11-cli_11.4.2-1~jammy_all.deb
+SHA512: 6880482b01a02744984633938fa8d333b25125bb333863c996e258cc603f3c8fff046ba8ae07ef456adf4fb8fda64a00e37b26c497ad1c0824bb4e1f540d4714
+Size: 2748
+SHA256: b8677907cba85b0663785427abebe35cc0993defa0bffadc276281416ce7ac77
+SHA1: cc743543d62043c49984f9f809d8dab2c3036ea7
+MD5sum: 0a3de4b329ef783b247169a3d12fc1bc
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebo-release/gz-transport
+
+Package: libgz-cmake2-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 26
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-cmake2
+Version: 2.19.0-1~jammy
+Depends: libignition-cmake2-dev
+Filename: pool/main/i/ignition-cmake2/libgz-cmake2-dev_2.19.0-1~jammy_all.deb
+SHA512: 1966b35207a4cb9b4f1d326cba77ef492c34a8b71803ee78f6801686f121112f74f5d87ecd798f7c661116bee6faf0cc996327bda1f89f84b96e26f3a8c8a0ca
+Size: 7264
+SHA256: 9ce80478e0e280489c3938196880220e2b138c5f735c39cab810e7f575677753
+SHA1: 72257636a5ed532129928b3c7565239db9c508b8
+MD5sum: 87d9f6a7a85fac6a3014beb0a40c6bb0
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-common4
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-common4
+Version: 4.8.1-1~jammy
+Depends: libignition-common4 (= 4.8.1-1~jammy)
+Filename: pool/main/i/ignition-common4/libgz-common4_4.8.1-1~jammy_all.deb
+SHA512: bccefdbd01140521b5ab5620728f9c5692acffbfb8560703789fe367eef2d6ff49aff4cccaa53381d28d870c269a9921d0aa330528b1b858f52e5558c89eb429
+Size: 1736
+SHA256: 528099999cfb53295d68a095c1f2ad597ecb102d126929dd87492235548ea8f3
+SHA1: acce468a8a565497fd9d517ac9822c0af14a79d6
+MD5sum: f340100a6a162f038ebe3a7f11faef9a
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-common4-av
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-common4
+Version: 4.8.1-1~jammy
+Depends: libignition-common4-av (= 4.8.1-1~jammy)
+Filename: pool/main/i/ignition-common4/libgz-common4-av_4.8.1-1~jammy_all.deb
+SHA512: 2fbabc7e717f753dcf7f4e8d9d81c07b2185e3dccf63ae381631122e97a32b692e88dc7322de4c6d2d22a2caa3d69bae04a170584352427bda3419341b33c7a1
+Size: 1748
+SHA256: 77ff1abf59cd321c88341fe1bb058e7d84e01a999e4347ba31baeca373b68019
+SHA1: e0c3375b3cc046a432e6642b0eb87d419ef6b19d
+MD5sum: e27361f47d9d7772306892a6b6349aee
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-common4-av-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-common4
+Version: 4.8.1-1~jammy
+Depends: libignition-common4-av-dev (= 4.8.1-1~jammy)
+Filename: pool/main/i/ignition-common4/libgz-common4-av-dev_4.8.1-1~jammy_all.deb
+SHA512: 5c63fd35e12e6f1603a75daa41d48db8b7e6fbd49d926a187ca76af4c63037470d011217898ce733b7f11b97d616eacbbf225f63b67d65393ec92dd86f7e02a9
+Size: 1752
+SHA256: 645e62b9974919219ba96be58ff9b8f5c6ced4f068acbbc4054ee391e27e85ac
+SHA1: 633706000bbb61a2aa6b13f881788c737e6019d0
+MD5sum: c7db0eb0ef72508e8b101445dbd0c2a1
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-common4-core-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-common4
+Version: 4.8.1-1~jammy
+Depends: libignition-common4-core-dev (= 4.8.1-1~jammy)
+Filename: pool/main/i/ignition-common4/libgz-common4-core-dev_4.8.1-1~jammy_all.deb
+SHA512: aca025536f0cc180d2d92227ef25c41d5bc64a0876699e5a68b0f4d01d874eba5a5b4b576816b7b1759d024748f69e42488a33d370fcd25df317de3d2e929175
+Size: 1752
+SHA256: 78c15774620e5b71484f41413d085b1342e6adc6d6d7815bb4c9bfc437ddb0f2
+SHA1: 3d66021edde64be8e6a9cb10f89c4de68790f90f
+MD5sum: 728ff27aef34c347256a2ee76320c4a1
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-common4-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-common4
+Version: 4.8.1-1~jammy
+Depends: libignition-common4-dev (= 4.8.1-1~jammy)
+Filename: pool/main/i/ignition-common4/libgz-common4-dev_4.8.1-1~jammy_all.deb
+SHA512: 4b39b33d6f2cc39c1a7601751a3eeb8272835ff3b1cf48be43339503131c90ccefeb30f89d71a5618c9cbc9633dbd7f79a8339da6cc0358e9f2ea5d951d45013
+Size: 1744
+SHA256: 56904abd807fab9d8308a8dce9cb107aca8ce30bac65879bfc205fe6905f402b
+SHA1: f77d664e2da377a55e0f30d60b9c91319f018442
+MD5sum: 0b825dc629928c6b163e0fd3f15b7a6d
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-common4-events
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-common4
+Version: 4.8.1-1~jammy
+Depends: libignition-common4-events (= 4.8.1-1~jammy)
+Filename: pool/main/i/ignition-common4/libgz-common4-events_4.8.1-1~jammy_all.deb
+SHA512: 13c7f1ac7830f73ec1954c18d7f2c79124a6fcb19e3addc668af78b701f5259664a79412b731ab57d707d3faaa4acdbed732417cfc44ef67a1a32165dc452205
+Size: 1748
+SHA256: de4d4f29f27628e0fdd997267a49beb18a3dedba73ea8c3e4d06a8bb198dd436
+SHA1: 31b1e6964148832485af1c93e5a9a7c4a5085f6e
+MD5sum: eae2c70efc8b7092de873102ca1eac84
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-common4-events-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-common4
+Version: 4.8.1-1~jammy
+Depends: libignition-common4-events-dev (= 4.8.1-1~jammy)
+Filename: pool/main/i/ignition-common4/libgz-common4-events-dev_4.8.1-1~jammy_all.deb
+SHA512: a288de26017de2ff98c78b221a7e5d2e25676a3b54d768e9006e86e17a3b4b9bb9e7f9b8dfc0f45992697f1ea125b32773e9a9691b1a4887ccb35571db6b1c54
+Size: 1756
+SHA256: a16777ac28407c4437c54bd080fab0b33ea4728b4149c74a1bf7f9c9e2ab7359
+SHA1: 679ba5469fdf85d08511f49de48e043841af1504
+MD5sum: 91b43c84d1a91e1368a8d1ba80121f4d
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-common4-graphics
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-common4
+Version: 4.8.1-1~jammy
+Depends: libignition-common4-graphics (= 4.8.1-1~jammy)
+Filename: pool/main/i/ignition-common4/libgz-common4-graphics_4.8.1-1~jammy_all.deb
+SHA512: 1367a2af1aa2f55927ee75597a7da47956cccb19eb8ce59dc1de5d3c50c18682fcc838052bd2a7a0b0232bbe57e2652c2aaa11d59cd15021532d53a835ea516c
+Size: 1756
+SHA256: 9f7b3bc3f78965407754a89d45a465b3c958b8d4eb3b47908b7119937803c172
+SHA1: 575dfaedff26d4d7d60a3d11e46a279d03c6067e
+MD5sum: cd3459d5dbf3d90e46f90a20b8e99b66
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-common4-graphics-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-common4
+Version: 4.8.1-1~jammy
+Depends: libignition-common4-graphics-dev (= 4.8.1-1~jammy)
+Filename: pool/main/i/ignition-common4/libgz-common4-graphics-dev_4.8.1-1~jammy_all.deb
+SHA512: e4586b7882f49908be06423d822b27068233f983365ae3d9e4b174e04fae5e7c7cdf77c7048e6a53e2d7423acd2f10861545b79aa050b1444c1c247016d98902
+Size: 1764
+SHA256: 325cd063e881fc26e1f81cbab8b52dc5dc8c5ac92e1302a4020f0f329e8974ba
+SHA1: 8d54ec27b324ecc1fb0d9bdd096ea4d6241ca32d
+MD5sum: 1d36a6e4a1d1412815716ca5f4923ded
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-common4-profiler
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-common4
+Version: 4.8.1-1~jammy
+Depends: libignition-common4-profiler (= 4.8.1-1~jammy)
+Filename: pool/main/i/ignition-common4/libgz-common4-profiler_4.8.1-1~jammy_all.deb
+SHA512: 7a4857a6bfb99bb0567cd7a449bc2e7d1215d31780df900fcab788ac0f7349ed57f64d33e430f4417103c350ed6b0709c6905ed53eab21e1fe95562d6ce65d7a
+Size: 1756
+SHA256: 0327dfe0b7e97fd638e8e7e9e51728359df1ecf0f442fa6f134010da66c289d3
+SHA1: 2cfce480beb932396b2ba49496f80468759ac0e2
+MD5sum: f03f696f58562c359105bda0f411740c
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-common4-profiler-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-common4
+Version: 4.8.1-1~jammy
+Depends: libignition-common4-profiler-dev (= 4.8.1-1~jammy)
+Filename: pool/main/i/ignition-common4/libgz-common4-profiler-dev_4.8.1-1~jammy_all.deb
+SHA512: cfa8d8f6cb1d77f94b6d160fab140f5c903335129bee3e8f695c4e0cdafe0ac6985b83df7dc11984d1d9b49448ce6bbcbdab4515f6466be2914d77d4278038e5
+Size: 1764
+SHA256: 3947ba6759f8fee4f7001a86ae25f088b4a8e1d84384404778eda3e4695fc9e9
+SHA1: 8ca6e459228a7e709e8b6c93223fe5b148659c06
+MD5sum: 82a0909012d0cf3ede5be86d91667ea6
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-fuel-tools7
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-fuel-tools7
+Version: 7.3.1-1~jammy
+Depends: libignition-fuel-tools7 (= 7.3.1-1~jammy)
+Filename: pool/main/i/ignition-fuel-tools7/libgz-fuel-tools7_7.3.1-1~jammy_all.deb
+SHA512: e8a317439abff40e1a63a0beb9bea22bcf3b3b68bfa812a1a6d9e012caf699d3777b90ffe718d2c8cafc5905842ffc6091881bf50b204543c4cd910601f1cd9d
+Size: 1664
+SHA256: de56933e9b8e67d9c36272c64579c265ea2ef678ac0c69ed112b173d80c34698
+SHA1: 41f2880803e030c1189de44c6c6e57fb92d46704
+MD5sum: b51dc99520320d6c06b9da35cc406e58
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-fuel-tools7-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-fuel-tools7
+Version: 7.3.1-1~jammy
+Depends: libignition-fuel-tools7-dev (= 7.3.1-1~jammy)
+Filename: pool/main/i/ignition-fuel-tools7/libgz-fuel-tools7-dev_7.3.1-1~jammy_all.deb
+SHA512: bee518254144a161e274b984a7355e82a905dbee39fa5aa1b1f71babe14cc87022a5f8d581b21314e057d306c7ebe6c1d2cfe5d034d521bf81fd0d126a262ecf
+Size: 1672
+SHA256: 7e6f970fae5cb2cc1375d19171a91c00e5ee1da2d9479d6b43b13aeb9b94b0e8
+SHA1: c20797ac25dd1c3863bd961c97350fe6f1aab60a
+MD5sum: 0b5ca77dcc1dd01728b663fe36e13eeb
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-gui6
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-gui6
+Version: 6.9.0-1~jammy
+Depends: libignition-gui6 (= 6.9.0-1~jammy)
+Filename: pool/main/i/ignition-gui6/libgz-gui6_6.9.0-1~jammy_all.deb
+SHA512: 23401fdf06b3b9c26eed87f95691a505718baae15be61301b5fdc0eb51205df2974e991c934382db961e67ee540504d7e5d6de994c79158d93f9933128325a17
+Size: 6156
+SHA256: b97121d9aeb1ff2f8fa6f9ef79a94dc8f42b28ef0396965cdbd064d872fc7eaf
+SHA1: df46d492caa6237c5f37908d042d99296a277d1f
+MD5sum: c18a722326deb3bd5aab97aa4196c605
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-gui6-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-gui6
+Version: 6.9.0-1~jammy
+Depends: libignition-gui6-dev (= 6.9.0-1~jammy)
+Filename: pool/main/i/ignition-gui6/libgz-gui6-dev_6.9.0-1~jammy_all.deb
+SHA512: 4cdb963662e8af9c8267411e3c65adb1f24f6789da8c6d1e91ad8c6286c109044628f6f5f1c593c1efd0fa5e58fad25ea1cb277a340562f0b36dde51cd7de364
+Size: 6164
+SHA256: d323be7b096c3e63bcf03b891013db0433ac53dd4973af3282dc600b1176d557
+SHA1: 2a6890905d2dbb322b832aa23702c67cdd10125e
+MD5sum: b097890dc7600da9958acb1855b0d36a
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-launch5
+Priority: optional
+Section: oldlibs
+Installed-Size: 27
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-launch5
+Version: 5.3.1-1~jammy
+Depends: libignition-launch5
+Filename: pool/main/i/ignition-launch5/libgz-launch5_5.3.1-1~jammy_all.deb
+SHA512: 8e52616d932dfe57780dbdb6fc3ea79333fb2bfb9feb77af43ecc125e446f94f6ab487f372c8f97534cf591344eac60aacd018d4798649061250e946789c833e
+Size: 7192
+SHA256: 0105b46f1c2a5084afd093eb4138c5bf0e5c4ad32ddb2ae85fce6fd674ce0443
+SHA1: 274834c368d59bd4050cd81edcadc6d54bc83fa7
+MD5sum: 68aa83697a2340b136bb32ecec7efed8
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebo-release/gz-launch5
+
+Package: libgz-launch5-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 27
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-launch5
+Version: 5.3.1-1~jammy
+Depends: libignition-launch5-dev
+Filename: pool/main/i/ignition-launch5/libgz-launch5-dev_5.3.1-1~jammy_all.deb
+SHA512: 4149cff1a22b607ab4c9a6c775c7f5d08147e3f9beb707cb2591e96712e95507cf8a880fcd10f211127ce6f816bc85ccebb0ebb09185b7a9569813a8eb841373
+Size: 7208
+SHA256: 9da5e40333feb8b25da5730c7eee7659920f9bd570c170e0710a2c46aa49df00
+SHA1: bcb89f5c6ea2abc70ba94d276a642b9a3e94ddca
+MD5sum: 20e89268e8a7aafa423285c830d9e315
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebo-release/gz-launch5
+
+Package: libgz-math6
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-math6
+Version: 6.16.0-1~jammy
+Depends: libignition-math6
+Filename: pool/main/i/ignition-math6/libgz-math6_6.16.0-1~jammy_all.deb
+SHA512: 1ee8e8e619df24d92a36fadbfab93db9c7f7795b114bdc3a43061b74fe80990828efcf892cee24efd49688fe3259443383cb340a477fe0d51d55454d2c835695
+Size: 2764
+SHA256: 3962e2dcdfa8b50f28be50b5a6a803db01c4e1c8a34f4b927430206ff1b4caa0
+SHA1: 962a0c48cbf6d7df61c9e097f98605d93ca63634
+MD5sum: 60c67b7701b40d21f7a3d0d24e097ec9
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-math
+
+Package: libgz-math6-dbg
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-math6
+Version: 6.16.0-1~jammy
+Depends: libignition-math6-dbg
+Filename: pool/main/i/ignition-math6/libgz-math6-dbg_6.16.0-1~jammy_all.deb
+SHA512: ef54be8a0e7f9d6f74fb1e7830d6da15fc0af6916b88f8ee76aee928a252674b39eda3c1540c778f20bf057829f9a5219668a0dddd376afd75ddb8478bdd9ba2
+Size: 2780
+SHA256: 1a6302d2417aa5b56e693452528d613e72163acc2b7e3719dc5780f9f2266b4e
+SHA1: bbfd82f0f16c015214bcefef1f6c3c465b0e7504
+MD5sum: c7ca48448300fe317c6afe8d9543bb7f
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-math
+
+Package: libgz-math6-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-math6
+Version: 6.16.0-1~jammy
+Depends: libignition-math6-dev
+Filename: pool/main/i/ignition-math6/libgz-math6-dev_6.16.0-1~jammy_all.deb
+SHA512: 827ef76093dfb8edc9084d61b68ec3f0bfd8f4d5b813e76167c0b4eb84921fa675268a72473c335fa567cb828fd5c9d4b400b66d5bfb47cdc114a4c315e12b5c
+Size: 2776
+SHA256: bc079441d2d2484a100220ec4ce8caec567f8fb0e820fbeb7e66b1cf22b74773
+SHA1: 7dab83610ed65422fc77574487d4c2b88b433aad
+MD5sum: b66f5cfa3d6898a18176fe0f2aa9c76d
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-math
+
+Package: libgz-math6-eigen3-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-math6
+Version: 6.16.0-1~jammy
+Depends: libignition-math6-eigen3-dev
+Filename: pool/main/i/ignition-math6/libgz-math6-eigen3-dev_6.16.0-1~jammy_all.deb
+SHA512: fbe528159455a1e043f8f8b112c280ac343f56e3e2cce3fa117da12e07438382c12873ecc0afaaa5c05a7d4de3f24fef9e4c2112b4fd5fc78dd179cbd6a1842a
+Size: 2788
+SHA256: e487c6f06ea4a0e2fb520181263b4a9d33cf10961c705285d75c7ba8c3390d7c
+SHA1: 2ef39c7168b7d950a4ae7f2aeae793ae2a501210
+MD5sum: dcc38c9eb5577fcf2158aa73e9448e77
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-math
+
+Package: libgz-msgs8
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-msgs8
+Version: 8.7.1-1~jammy
+Depends: libignition-msgs8
+Filename: pool/main/i/ignition-msgs8/libgz-msgs8_8.7.1-1~jammy_all.deb
+SHA512: 4ab197469c09abc2843a21d395b117b049f34d5a831eca8881d97b3f79b7dc730ba9c07a259b74f1a47943fe1ab9bac27e8daa19423532af5a0fc2a8a6547cb4
+Size: 1752
+SHA256: 31b3026136df5512de3d8621b03e6342068411f260dd936deff1601a9d6ca679
+SHA1: efe8c092a8f97fa4a3083ecbc42d4073b4091261
+MD5sum: 1a862d9397cfe16098234b568a3b37c9
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-msgs8-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-msgs8
+Version: 8.7.1-1~jammy
+Depends: libignition-msgs8-dev
+Filename: pool/main/i/ignition-msgs8/libgz-msgs8-dev_8.7.1-1~jammy_all.deb
+SHA512: 6f11a8f98672cfdd4d128fb740fdd6f14378b3f321f42ec4ee8b83146e7cbf91b3e9fa8b6914bc0d96a3577d0042a7e7db13de24b6dfb876c26b10e1a7d0e190
+Size: 1760
+SHA256: e65aaa7539c1b19ca8f90e8f88bf78ae1b10e5694cb0b278ce837b23c05ab8d6
+SHA1: 3d1149fc1c12bca5eab68b8b9c3b9a68c5174ae3
+MD5sum: 06bc5f4a73222008f07cda67f2fc56d8
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5 (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5_5.2.0-2~jammy_all.deb
+SHA512: a913117959e54a124ac13ce9d10e705578e39f035be0561156392198926123d38d88dec75107544e6d69db6cf773450a7e26360f5dde8e6c96a2cf67b8673f2d
+Size: 1576
+SHA256: 15ed7ae443c0ac68a0049a4d7efcb5f868e86eed4543c849bafb6df43b5aa5fa
+SHA1: 4ad35390cb6fb2c7b3873f559cebe1cb3f82521a
+MD5sum: 5b37c56785943cc881e9c44f46a467a3
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-bullet
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-bullet (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-bullet_5.2.0-2~jammy_all.deb
+SHA512: 1d71084c8c3fb241eb1752fbd6bdb88f08c81c50df59e2c1423ea359321a9f8e193a5562cb196e11694e418c2765e6e65e9a7dbb0326c24c9178825b1b41eeff
+Size: 1588
+SHA256: 146a5b0dffa703b90b8e87ac49b56f759bd1d6d59559338b170ed676fb87ef34
+SHA1: e5c3d6961b4e818ad3c0402f3187b55072175e04
+MD5sum: 3808da83b76b0f66af3ba734a665cb57
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-bullet-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-bullet-dev (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-bullet-dev_5.2.0-2~jammy_all.deb
+SHA512: a430381fe43ed92e1b32316e951631aa2011307f5bc01a0db6c1316ac16a31222c0bab0978f03ecb798af4bf25f3f72b7b15fbfec6830b3e0632ad00aab2d4bd
+Size: 1596
+SHA256: 54a2579de3810452f44414d30638701fc340e14d4155fc1aad8b60aeb3da27ba
+SHA1: dd2c770fb22845286a8cc7229a723a599a23f59f
+MD5sum: 59b4888e5c97626deea6688e66de61d4
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-core-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-core-dev (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-core-dev_5.2.0-2~jammy_all.deb
+SHA512: b9e0c425fea6e9dcc1d4ccbd45a7f51045a981ce690757304b171d91f2fd6265a96677a06ad5d33a5016a9440c390df53eef93f4cdb5705451c9205debac50f3
+Size: 1592
+SHA256: 01463731510320f9594974be9c120669de5da951899dd6b8b1f300a05e70a859
+SHA1: 4fda04ec7a1ea0643d43179fd364c73df275dc99
+MD5sum: 931eab0e8b18f705a8962b36c7b74713
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-dartsim
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-dartsim (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-dartsim_5.2.0-2~jammy_all.deb
+SHA512: 16d76822c0745c763b464508af043ac355eb53c18b5ecc07c6cbc95fd4a133982814e306eeccf936f3e83557b0eeb7707436d21799e488ecc5cb552b5755051b
+Size: 1588
+SHA256: cd133543015c6976882d5033dd7cef88d231b8e38437ec107e1b534dde8317c3
+SHA1: 0c64e0b40fdf786fee3bbb586d86277a650cac21
+MD5sum: 9e39f2ef8f473c8227a119d96868bff1
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-dartsim-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-dartsim-dev (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-dartsim-dev_5.2.0-2~jammy_all.deb
+SHA512: 53ad3add19b313d1f061b529e7a7a728260ba83b803ef797e4f8377c11e6ffdd50c078be2e4f5604e6384a1f617732edf9cfe85d2b37899063b713ad8b4affef
+Size: 1596
+SHA256: 338e2df54989b0370e33b23a7a1ce967458d9ad7c2dc06948f3634a01a4dc853
+SHA1: f66a026c735706dc1ee4caca5e57c3a09a22ce37
+MD5sum: 3da3c1451497f0db3aaf6206691ff359
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-dev (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-dev_5.2.0-2~jammy_all.deb
+SHA512: e821648c8e48c2fb1fbd1e8866f9bfc4fb4902d23a7e64549308107bf7d0f9bafc850caa8f975375500587c3eb5b155b6fabe1516e3c013a0d8ee28576041a77
+Size: 1580
+SHA256: 317bded36027478a4fb253ebceb1340933a937cd65d30faf473d9719b996eae9
+SHA1: 17a9ff2d98c4af4b56d953ea3b34405bcbbeff8f
+MD5sum: e68913cdca0b97ecc2c6b16ddc23ca3e
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-heightmap-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-heightmap-dev (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-heightmap-dev_5.2.0-2~jammy_all.deb
+SHA512: ce33f692021220342336e4205fb760ef0f082ade56e10eaa8e1a451980f05a35f2d533fc935b62eb7dcb44778f6f5d47c2458c6ea6cc662b432727a6efd3b17a
+Size: 1596
+SHA256: ba5a310ecabbe2042571970f6848ffcfad8f855641f7bcbebd4f878903210a7c
+SHA1: 919f2668caa7dc9e9e38a112bcba02fe559e4a7e
+MD5sum: 2b96698779860d7b30f37e43f777f83a
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-mesh-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-mesh-dev (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-mesh-dev_5.2.0-2~jammy_all.deb
+SHA512: 643e1c9665b8fcc0fb15117a96bbbbafb5b07c3cbec3dd17dc1310554191cd1a9ced77b3ea64f83635d6a6a1162815485bb1db99682d80e9fa924f86f83073ac
+Size: 1588
+SHA256: a152ad917172789683d1084177d97f102077fbebc3208c5cf884ba8535c98fde
+SHA1: a022ab805ccfb708b6f5ec80144ac0f71f232384
+MD5sum: 2e8300a8fe7fea123edb54c0d99158b9
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-sdf-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-sdf-dev (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-sdf-dev_5.2.0-2~jammy_all.deb
+SHA512: c8c26456505a4c1985871a638b9e1754233613b74dc3c7ed074fafe20b88b43066a6ae95823331dcab35a3fafc71b338865c28c20c778d0723e1c8244a0f9a82
+Size: 1588
+SHA256: ff1eb47b600e65a914470d256fd0b2310c3f9d4c2b24816141d546db72567ce6
+SHA1: 79996baa069eb3a2f9b77848f31f1c928cdcfc37
+MD5sum: 03f93243eeb57bd3fe3c17a1dd47fc02
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-tpe
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-tpe (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-tpe_5.2.0-2~jammy_all.deb
+SHA512: 02f36618da1e8c6640478acd049eb58b953ae1882dfc4e8b2ccee548923553faad57857557adb1284eef2e79a0e66382c42a50d33a7b719fbb9f9dde503baafa
+Size: 1580
+SHA256: 89ba6935f0e10628c137cfdc1f1867163a404cb0a0ac48d378a9d80eb2d7257b
+SHA1: 985b27e2dad56fd49c2380d6195645f726e0db39
+MD5sum: 3695b9bb160e0912ddd640998ae4f136
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-tpe-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-tpe-dev (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-tpe-dev_5.2.0-2~jammy_all.deb
+SHA512: 717b966932a65b341c7c56bb53d916554c215817152e665e26ba0db8936796b36ee3b2d024c3332e60bb4c752cc4854a4dca29ccdc96a648cab058efb9f70159
+Size: 1588
+SHA256: b2f5fb26ec3fc33565c3c486d086ad9e02e3dfe19298f7ac60541d3df07a16da
+SHA1: 28deb3483c4199b17b6e653b676f627dabf62257
+MD5sum: aa81ecbd2123ace36d1edb1e22be71de
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-tpelib
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-tpelib (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-tpelib_5.2.0-2~jammy_all.deb
+SHA512: e3d0d20b7949f4dbd84a91198708fa40756d0282331c0da94f6429f9c3194a23ee9c1bd170c4594e80b090771842d8f4d3030f31dbcceec4ed62d781dc53daaf
+Size: 1584
+SHA256: f828626311bd6e9c7b882a40329940e12d001da55471384b19d91dd31cb4bcca
+SHA1: 6652de65b2c3ec5d967f8d16d5c8ff8028cad856
+MD5sum: 059828cc8f16c386b21a8119acb2d667
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-physics5-tpelib-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-physics5
+Version: 5.2.0-2~jammy
+Depends: libignition-physics5-tpelib-dev (= 5.2.0-2~jammy)
+Filename: pool/main/i/ignition-physics5/libgz-physics5-tpelib-dev_5.2.0-2~jammy_all.deb
+SHA512: 140b5c72487e9ba808a73bc594a2f12f65e257cd99e56ba9816ae83b2c93eb8302f6f648dea4ac5a733ff7269cdec742121f61d555655747f64c9cec030e14b7
+Size: 1596
+SHA256: 989db03a64198e5d30e6b29cb3455558d04bf6aeb30afdce926e08a3bd70a3d1
+SHA1: 745cc8d38cfae099db4ca79ffc59310a1cd4ed4f
+MD5sum: abfc35bc9df5e94fbcc14bef4acdebb5
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-plugin
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-plugin
+Version: 1.4.0-1~jammy
+Depends: libignition-plugin
+Filename: pool/main/i/ignition-plugin/libgz-plugin_1.4.0-1~jammy_all.deb
+SHA512: c7d9d30543d83c9b41de540a195d97697a9256e1b64d9e3d61a5f5cab9e6cf23d0b90bae1a4fec19897d7b42e29e4e1529326efb2d85563b82b99971180ffcc5
+Size: 2428
+SHA256: f0c8eca65db8aada09a2c5ffaf5f8a1a56730f31a77aa187299b0253b6e801f9
+SHA1: f33c9af4316cb0c96dff8b671772555e69302f35
+MD5sum: 8563c24738d869e4bc43ba9c7f6777c7
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-plugin
+
+Package: libgz-plugin-dbg
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-plugin
+Version: 1.4.0-1~jammy
+Depends: libignition-plugin-dbg
+Filename: pool/main/i/ignition-plugin/libgz-plugin-dbg_1.4.0-1~jammy_all.deb
+SHA512: 7835b9887f745e48a40a2782df05e24e4aa3325993cc849e24e1947209c9085691cb3163f69f4d273fa9a7ed3dc2b8bdcba7c71174a218216c77fcf291da2661
+Size: 2436
+SHA256: 7900e86fdc76233afbcc9191e386eb50f4ae7ac503e6e22cba1f1be3d930a36c
+SHA1: 156effa09a88ec3c351c352390d267ff9274f12f
+MD5sum: e243df98e1ed0172579ecfb228cfda04
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-plugin
+
+Package: libgz-plugin-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-plugin
+Version: 1.4.0-1~jammy
+Depends: libignition-plugin-dev
+Filename: pool/main/i/ignition-plugin/libgz-plugin-dev_1.4.0-1~jammy_all.deb
+SHA512: eefd5c268c14157f134d5544ac2ea9feed3e9f6bf14fabfefc2a6adb0581b7aaa6767c3b412b7fd78c05fdd395053f58713a4d1e7fd6fbb64a8b404fc4631337
+Size: 2440
+SHA256: deefb08d85dbf950e5b866388cd2009ee3989630ac5722ec3a91b7ccde609ad9
+SHA1: b1ec83d923ca44b6f8bff14cb0f1f8e6f23f53a5
+MD5sum: d3b49e3bf1ee82cf85f129fbcbbc798a
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-plugin
+
+Package: libgz-rendering6
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-rendering6
+Version: 6.6.4-1~jammy
+Depends: libignition-rendering6
+Filename: pool/main/i/ignition-rendering6/libgz-rendering6_6.6.4-1~jammy_all.deb
+SHA512: d4969a4b19bbc24c80f6af77e398cde39ad19c5500a6632b6604c923f0eb1a301d5e4ae9853e27386206b2c16a2de8cb819198fa95242015c17a44adba51f0da
+Size: 1848
+SHA256: 19b4e62827649fad2b21ffaeda68637bcf8a49e98c74cf52ca73d38ca9205561
+SHA1: 03ff444a74c47803d72f57ab9f312fdfead01f93
+MD5sum: 340d3e4bdd6cdf4424a21e22a1a367ab
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-rendering6-core-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-rendering6
+Version: 6.6.4-1~jammy
+Depends: libignition-rendering6-core-dev
+Filename: pool/main/i/ignition-rendering6/libgz-rendering6-core-dev_6.6.4-1~jammy_all.deb
+SHA512: 6ef76af1739ca724bc722289608c24fbc893cf23eb061b9f1ed545e091862086f39c251896413d6d0f2c6f6dec738cf5fb7a3a8f8f2ab9d225595de6f6c601e6
+Size: 1860
+SHA256: f82f1e04e702995a2ef8804b521aa51d5af535b342358d7ec2ba383495623717
+SHA1: 71cde29d002827b9973b8eeb8b8c2b5c0070fd7a
+MD5sum: db308fd234cc4ada71f00606b9784c4d
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-rendering6-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-rendering6
+Version: 6.6.4-1~jammy
+Depends: libignition-rendering6-dev
+Filename: pool/main/i/ignition-rendering6/libgz-rendering6-dev_6.6.4-1~jammy_all.deb
+SHA512: 284523f395e53ef8d0c963f45830bff4978a47b549d9e6f28259697028fc19740e6b0d5ccd6a6866e48fdf536d7ddf98e2641065a56fed810441675494da2eec
+Size: 1852
+SHA256: 1869c51f41fb6e64f5fca283f6e61acbd3bb1e3bb9ecd684db561c04d1887a66
+SHA1: ba757c3786ebd17e094304a6eb30d5128cc17c36
+MD5sum: fc91b5d4c72fc45ea3663f04f66dc59e
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-rendering6-ogre1
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-rendering6
+Version: 6.6.4-1~jammy
+Depends: libignition-rendering6-ogre1
+Filename: pool/main/i/ignition-rendering6/libgz-rendering6-ogre1_6.6.4-1~jammy_all.deb
+SHA512: 077e43cdda05816c809853a9435860831eeec5410ff1cc0698be06456cdf8e7308f1dd5f3d6a83f6aea81b61049c8991398ae702c76f9dd9bd489cfed44f3c6d
+Size: 1856
+SHA256: 7bdbfed6f00cbd5d75279f84029bbeedca8a5c8123cf48c850e5dbe22912cb9f
+SHA1: 2a017cfa164f0dbc8fe0c8b2179ae1db296576aa
+MD5sum: bb91ea5aee4cfe291d0818b57e7f6adf
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-rendering6-ogre1-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-rendering6
+Version: 6.6.4-1~jammy
+Depends: libignition-rendering6-ogre1-dev
+Filename: pool/main/i/ignition-rendering6/libgz-rendering6-ogre1-dev_6.6.4-1~jammy_all.deb
+SHA512: cce519ace255f140170e2b361f7286dab408057909f6b115ac7a5bad8fe7cfe4e149533a121a89f05fb34706d32e2546e7485084dbbbf8222d491c2dea253a28
+Size: 1864
+SHA256: 037f021f579e68e372340166990c3a76f01b5e3b06e49eb4baabf7b68fb6052d
+SHA1: 0fb679ca9c2002af6bf062785795906f8144379a
+MD5sum: bc3eb5643039dd3434d7ff53826072fe
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-rendering6-ogre2
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-rendering6
+Version: 6.6.4-1~jammy
+Depends: libignition-rendering6-ogre2
+Filename: pool/main/i/ignition-rendering6/libgz-rendering6-ogre2_6.6.4-1~jammy_all.deb
+SHA512: 69f86a5a4d63fbed1771caa2d774307e3a62a3ee1da6c5f1f6eab955cb856b6b51a334cd5f053c9a2039065f3e2b321abae9943120bd8b0edda7b3c08f1a1e07
+Size: 1852
+SHA256: bee29d7a94ddcb1b13da369fc4d4af12930b3ea14ea6af44275131adea6bb4be
+SHA1: d429ae53e5c5fe499226aa462c2564da85acbbea
+MD5sum: c92b4ca6e08b1e06a4d3f3d5d02323e0
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-rendering6-ogre2-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-rendering6
+Version: 6.6.4-1~jammy
+Depends: libignition-rendering6-ogre2-dev
+Filename: pool/main/i/ignition-rendering6/libgz-rendering6-ogre2-dev_6.6.4-1~jammy_all.deb
+SHA512: 16b04af6d18c89632c6bd4c043fba37c63e569e4298c8aa02d12a3b0a629fbf7a0b4d0e85689b7e49e8de66286395ee71a4fabb206631e911ce80431856e9bc8
+Size: 1864
+SHA256: 8f26278bd5f91f179118a2668dc1ff8fee58da25d113c66859f3516a7952b27d
+SHA1: 9b5f80fa370a14331a0123be51082dbb3777856f
+MD5sum: 8c60e5aafc2b9654f578fbf2b9d559c5
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6_6.9.0-1~jammy_all.deb
+SHA512: 7835adc870d0b3bd02b1a211e33e2e62658efa05221497f022517bdfd3deed072ce51cea0ccf2d47092754601911576d229aa24116236606f5369837d549f8e8
+Size: 6328
+SHA256: d2d0bb50601150b4aee7b478d15191fc95a4565f790b3ec406f89a22c3a4aaad
+SHA1: 6d0fd8b227e09a299375ab6f6438d97d2218a4c7
+MD5sum: 31a1af987e17eaa169cc4d349a34380a
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-air-pressure
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-air-pressure
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-air-pressure_6.9.0-1~jammy_all.deb
+SHA512: 8b077faf9832640d7e51a2ba4a60685c18d33958439cadcc86b898fd9b279e48e2cd16fe18c65457f5869d6fcbd84c5dacaf3df9ac4ee1e83580a7bfddf69921
+Size: 6348
+SHA256: 50fdc7a0f9a94d9768d55098dc5e5c1ba318eff7d41d06365a4c9d3c66fb66a7
+SHA1: 09be15de134d177cba2141ba17a3d81ce2832686
+MD5sum: fed0f01a744dc4bf7da63720e762b55e
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-air-pressure-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-air-pressure-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-air-pressure-dev_6.9.0-1~jammy_all.deb
+SHA512: fc57715873701d45ea978eefa64f39010246ddccdce2dbaad70f61f8ffcc78224d5bbbbfc7d1f83b70be641d594a34904330f348f747546303b8b4e9411b8b8d
+Size: 6352
+SHA256: 367fae04e59abfcca8ec076e65d55064e5cf4ad3c18e9f907df812a08aa5c8bd
+SHA1: b540f7264dcc1d236a35dbc667167fea1699d7fa
+MD5sum: 56d8fec53c98a9e42b76a77c3198793d
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-altimeter
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-altimeter
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-altimeter_6.9.0-1~jammy_all.deb
+SHA512: b92d38c8f72633966a7c11422c6de03e7eebc2f923490ae39aa7dc87ee0c98a3a2c02ac25ab6ea5784024e0d2a6b866f3d70f458a606e3319702935050497810
+Size: 6344
+SHA256: c46a4a0d5894a46409119ec5a3098a759582c4e4b635bc5f6c2fe03a6fd427ba
+SHA1: 8c5daa42a55e14d0b8b1cea63baa285524e8d74d
+MD5sum: 674b6afc2099f9edf20f495b0bead700
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-altimeter-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-altimeter-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-altimeter-dev_6.9.0-1~jammy_all.deb
+SHA512: bb967269f60a0c233d0fb12a0a6e76f389e2fbd0382e6342ed592069a65dd965e2dea713a81b9d0a5bdf85fac29225f320421f603f5eb36e339bee02c986dcca
+Size: 6356
+SHA256: 596e9610e5191db01e2c02397f8388538f3ae88ac5a5368411a961685ff5ac6e
+SHA1: 863ec26065dcd0fc06a57eaf4d76f8632a438b59
+MD5sum: b5d4239cccfaddff2b4205d2ffbc12ab
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-boundingbox-camera
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-boundingbox-camera
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-boundingbox-camera_6.9.0-1~jammy_all.deb
+SHA512: 1d966a8f1a2cc7da0e7fafdc6448f3139dfb4012ae7bd1c7e0282f39daf593b9fb1495ff6790a1f9d485d8fcbdcea723f46b88ef3daf73914c3ea1796d52e5dd
+Size: 6364
+SHA256: ff93db2a02c044c8a975e5bbe67821ce4d6c38f21a062648ea14c077fe4be4c0
+SHA1: 0b43b0f4b1d6e210689ecf6381dea16c3237626b
+MD5sum: dcc428aac266525610077e6add2577c0
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-boundingbox-camera-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-boundingbox-camera-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-boundingbox-camera-dev_6.9.0-1~jammy_all.deb
+SHA512: befe156f35523ab631599c1517d9f81a788da80493a67b7c783ebd1650f79df666d5ecf520906e30e371203baa0f4fc3820a9467b9bc7dba34eed6041b5e7660
+Size: 6364
+SHA256: 190d78935a7466d8deccb8a5792a50faf617b3521c3716bb836d3bc283e93ac5
+SHA1: 87f3c5784c467344e054d317416a87a9744ed8ab
+MD5sum: 942391fc0b67c195970d3e754273e5fa
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-camera
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-camera
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-camera_6.9.0-1~jammy_all.deb
+SHA512: 8159ce84cd034f936ad650bc65071772b617b7d37d4e4d88103f2d655d6d6947bfdf4920254111b12f80d57f615c812fa460c3ae9201c1112e17ee92a0eefd83
+Size: 6348
+SHA256: 87dca491c202b95569b6a23d33107acb08e153dc58aa56c9d471c475d4ac8d8a
+SHA1: 19213d762b4ee97c18d13d778201c4197d9b38aa
+MD5sum: aac754e03d69bc4f48ce90b8f9c9da9a
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-camera-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-camera-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-camera-dev_6.9.0-1~jammy_all.deb
+SHA512: 43aa80f943e5a57b6a68da20c69938099c2e9f1a007341fdef800c69af77d13d940b914474713064a9ee01aaa619b472dd5706d256fd9f31b9d50c62451c8ebc
+Size: 6348
+SHA256: 9c168a0d40b853f9bd81b9eb306077fd0c644fa5e8cbb557981fc68c76de20ce
+SHA1: 95f21da7e5d43db16013c4cdfb59d8881b27865e
+MD5sum: 2d60ed5f89e6115768df78b6159a23d8
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-core-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-core-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-core-dev_6.9.0-1~jammy_all.deb
+SHA512: 0ee90d5adfc95f2924a2c7e1c5450ae24c7704b60be34c3fc40e39076cea0e145edb86ac2d770ac8c5388611ca515ed6ed91c5ad193ae29706588609d3c308f7
+Size: 6344
+SHA256: 2ac3cbcf33ec0ab247b903593de35da8e6af856f622549e8fce4326b81fe0990
+SHA1: 412dc0420b3b85a24e1c00d1c7e49710ed9b8a5e
+MD5sum: 0d0e9f90550d7a93a92d180d8feee8ff
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-depth-camera
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-depth-camera
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-depth-camera_6.9.0-1~jammy_all.deb
+SHA512: 997f9322f6ed3303bfec89ae5b88271a7e2ac0bf4100067952c04d494a483d0a7f7fb2c9bb96cbd95bf8460d071f469aa273b56d826968cc7ff26eb5b64e1013
+Size: 6356
+SHA256: f1b637ac3828d85f6fa5171aa9976d456479841b70202da94080ffa21e651f28
+SHA1: 88cc6d71f485757c77a5f10abe77cfa1cc5d2782
+MD5sum: faec5265d27df810aed61f06a05ccd19
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-depth-camera-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-depth-camera-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-depth-camera-dev_6.9.0-1~jammy_all.deb
+SHA512: e1cb94051807e8dcc33d112dbbd082e4e8bbdebed9b78ac65e0fedb6eb8a167463b40ce369f85e17972c0594b3bf50536e30f3caf0df6369c29eb3f21386d980
+Size: 6360
+SHA256: 7b0a9e97327830fdbc5cef18ed63bb74619988f9a694d594af4c2c8db9bbe4f6
+SHA1: 8e197e53e87dd4781ffefe81a0e64685b58176c3
+MD5sum: 2c345b3d8e97102876bb8ded10caad78
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-dev_6.9.0-1~jammy_all.deb
+SHA512: e8c9e6b1a8283061deba1dcd7c1361b8d5ca47ea04f2f964862dd5e1a85fa4e7ae930b928177ad7626aae56b9897daa73f6eb77a3681cf7e2fd43a7f6a10b336
+Size: 6340
+SHA256: 9397aba5b249b0ffe6ae96743ad8b10226c7a7826934ff0d0c728646d2218d0c
+SHA1: 77048ce576765df2e06adafc47f7ab4d02d9dbad
+MD5sum: 783e4f0a1d70bc49de4794a943753a9b
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-force-torque
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-force-torque
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-force-torque_6.9.0-1~jammy_all.deb
+SHA512: f182551e8ccfe390d6f9df5c9617bd67be49a5886d705f46715e3406a9d5208e5e2d32f6861a4fe00c2cfbfad0da7753c297b5f6665c8d9a0d1a4b05fecd7914
+Size: 6348
+SHA256: cd48fc72029ada8d48d8f5a6a9a396ac308bdca096d4e1823e36375869d75815
+SHA1: fa1af91fdbb6c43244623d305b6caef0036ac866
+MD5sum: e810b7c5a61cc0811800976965569c59
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-force-torque-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-force-torque-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-force-torque-dev_6.9.0-1~jammy_all.deb
+SHA512: a97f41f99f9ddf5b45d42d08745adb21d9feabab28b5843287866b8d2d7fd458564cd70bc17738eb4692b5aa20f1cc2f0877da1e7640c895786b9698a03634dd
+Size: 6364
+SHA256: 7f810b0a3c6fd9f377301c5c83f455ec007dba5fd543c63dc618416541428b7d
+SHA1: 650da1484773952690e1a5eda5f9f8e6454cbc5e
+MD5sum: 87da0672b7815c03fa05a8399db22c16
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-gpu-lidar
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-gpu-lidar
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-gpu-lidar_6.9.0-1~jammy_all.deb
+SHA512: a4656dca07766cb3fc31523a7ee1ca75a1e752dc037e0e60e4022f0d4ab673769e3d99c1331661cde3e201b32a3321ca2cd8c8d98d0f4ee8e1d4db401d93a1af
+Size: 6344
+SHA256: ca030c15f32c540f905a89df7a38ce9cb41aedadf9320fb071106ac4654a613a
+SHA1: 1c423d0009885cff2fb75bef0be39a764948d2df
+MD5sum: 32723c4a1094372384894ff0d2895420
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-gpu-lidar-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-gpu-lidar-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-gpu-lidar-dev_6.9.0-1~jammy_all.deb
+SHA512: b93f573d0459a0736d866cb61b403d278feea887dd112dd195321fc00988929436a762752f07fcadc37cb9117156016a3c6ed9492edf2a9b23fe1388782db98a
+Size: 6348
+SHA256: 1b8862358f6530b86fd2b75acc97cdfe46ee3e40f8262d653407146e6b0807bc
+SHA1: b65ef3dee29b8d39543f9a79332c12403ef0860a
+MD5sum: 07b7a68fa814dc0ae30fe6bfad548a29
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-imu
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-imu
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-imu_6.9.0-1~jammy_all.deb
+SHA512: 1852e2aa1fe0fb5e071d4d630fc8afd8263d2951b2786056a8c1a8dd086ee47aef237ae3a200b18442f387bb93e5e6ef0b6a0a0273cb007a261dc029c9a979c4
+Size: 6340
+SHA256: 96e67dff471d5920337419842730d2584f1ce0def84a8a6c583c5b4cb75934fa
+SHA1: 534f9860bffefc0ab0ad1d40c8cb817ab20c7ba9
+MD5sum: 45dfb225eaa4613afbf969614fa82f5e
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-imu-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-imu-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-imu-dev_6.9.0-1~jammy_all.deb
+SHA512: fd1cf3de2abb86b5c7f6e9f4350ae98f2d597592dd5641a77f20aea270bd854c5b5f81c8af39bee1987faeaf53742c57eb214b58a483979d7c7e9a3d3efd4357
+Size: 6352
+SHA256: 0177d38e88c01c7bb7df171279ba8e332151ed550950604ff0fc2acdbc88257a
+SHA1: de5473885afd4e84562c24926c8f908cc6f3b7e2
+MD5sum: 5e22a93bac45a785c1e258a3127a7838
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-lidar
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-lidar
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-lidar_6.9.0-1~jammy_all.deb
+SHA512: dbf870d5a1f85ee6b470133325513c2d6cd5ab03ff2aea10bb7cc8631d7c00b404f1c736be594d7b05c970ff9558c7595845a4ed4b6369e5240de15c1bdd07b0
+Size: 6340
+SHA256: 19fda5a0ebbca106df4353a3259dd8885ad3df58d02ad8abc7b61ee5925e7ca7
+SHA1: 5ff46b59d8bc8e012ef7a274779e3073b73f4f60
+MD5sum: 4a449048f4a3074747a588e0bc5274c4
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-lidar-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-lidar-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-lidar-dev_6.9.0-1~jammy_all.deb
+SHA512: f92867aaff8b6eff126a7bcea75f04cc0d1e96463f3ff593e9cca3deda5f6fd250eded92980c42de1519707394e84a1988c10cdd70923a177eb9939f0afd559f
+Size: 6352
+SHA256: 5f97bc2b180399f5a5db62171432403ba63d3f4cb3e8fd0a05e49b8dd0724e79
+SHA1: 9f1dba1eb633ab3728ce3428565dd9a820627f8d
+MD5sum: 7aa56e9af0c3d58864ee00bdfab949f4
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-logical-camera
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-logical-camera
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-logical-camera_6.9.0-1~jammy_all.deb
+SHA512: 9cc1fb34826f8b79b967c7e27b611126beda458d41be0319c7f0242826ede18f9d1b74d6cb3c479df14f4f52275c3c7aebcce21a321617597a2867d64dc850f1
+Size: 6352
+SHA256: 1990797bfc534e6800db473c4ccefe11629720d8fe7336fbce018b1ab055a5ae
+SHA1: 53faee610d2ebd2eaf1bb37ce13d9a56639396f9
+MD5sum: e984e1a777fd906d0050f14d38106753
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-logical-camera-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-logical-camera-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-logical-camera-dev_6.9.0-1~jammy_all.deb
+SHA512: f8edc0b4eb2f8c27170fabca021cf6d6649b352b50ab1a2ee37f0c8cfe3cfc8362025c55b49a92abb8cc3cc1b4fc0640ff335e0c6f3f20e1fd7c103509b9b2f3
+Size: 6356
+SHA256: be3612fd9ac196d2d80646696d34d1b6aa66dbc34ad23fc9bedd77fb5b7abac9
+SHA1: 44c4687f3a77ea42069658f921d4191a22a05350
+MD5sum: 7b075b3493fe41bda13eda4d8e4fae9d
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-magnetometer
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-magnetometer
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-magnetometer_6.9.0-1~jammy_all.deb
+SHA512: 662c001f91b2ad0e35c4ec0c4042bed7e1a4131e2182796b7a55858ed418c69ce5cadb289ce2db1234688129a771e9417d1b36af195bdc82794d6a9672769358
+Size: 6352
+SHA256: 2d2cb24b618f90ee58b9406a69e48be5d797e511ed575e59139e66d1dd63d9ec
+SHA1: a83ce8fb0b97224dcf5cb8953f0b962110475f5e
+MD5sum: d637f2cc48669acca9479ead0c45594f
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-magnetometer-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-magnetometer-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-magnetometer-dev_6.9.0-1~jammy_all.deb
+SHA512: b69bff9229d155891bc45f3df35f756787f451baf3b29c1a0c6204f4a42220056baef3d4cbcb5f2571d637a423db0c3bddb91a35e626af7050711b2c52e279d9
+Size: 6356
+SHA256: ae06562a7df83d34820cdb466d818048da55bdd72da0297aa54f7348e286127d
+SHA1: 406ac3c67c4c05d38c259ab766189e47f930e156
+MD5sum: 19f9a129aec7d79f36de7cf4e75d6fe3
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-navsat
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-navsat
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-navsat_6.9.0-1~jammy_all.deb
+SHA512: 22e3687404951eb510a266800d642b6b4864dcb0e009e0a56a25a309ceb6c145a1f3486ae8cd2ab02e00bd9ded3ad64fffe9faa1bed2b3768e61d1eeb91406d1
+Size: 6344
+SHA256: 9d1891d89770b887b559233026dbaa36feac5249d59ef9d86834279611976ff6
+SHA1: eecf0ed5baf893acd91e4770e5a92a1c9352550f
+MD5sum: 09ab1ea50b7606ddbf5c5c9fd91b7d6a
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-navsat-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-navsat-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-navsat-dev_6.9.0-1~jammy_all.deb
+SHA512: ab789f2a2f0487cdd1f95252a427682d317898cd3ad2c2fc0a31a6294263b6c68d3dc84d6c0b404dbaa9379ebf26e3806fe83a13c64c81b8470a8dbae99d5ab1
+Size: 6356
+SHA256: 53b26855ec5378c8f918f45db1b61e496cf137a057d2439222041772ef01d7eb
+SHA1: 53f42a7fc78cc7ca77ff4ee7a5b9f201d8dccf19
+MD5sum: ae4cfc40c4f0eeaec6a89d61b9904ca8
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-rendering
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-rendering
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-rendering_6.9.0-1~jammy_all.deb
+SHA512: 55659f027be427e893adb1fffe5d7efb0cb0f0bfaae095393ec34b307a6c0d78ee8e7b73205b31c1f9391410413916ee0c311b6636475e351cae63067db50a13
+Size: 6344
+SHA256: 65cccdbf8af6603da135517994ac4e8c2004eaffc840bb34b8055b9f28b5a187
+SHA1: 15f7a4deea0f4187a8170ced3a065738f7ba58c4
+MD5sum: 0bd5381fd1b0b0cdb8c43be491c43bba
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-rendering-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-rendering-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-rendering-dev_6.9.0-1~jammy_all.deb
+SHA512: 95378e5858c558a07a606b3b6b9c4fbd69feaf1aa39007c91c2cc8207d3e4c4b97d50bb62dad8334dded762653114e32661c8eb23ac81db7f54067c458b38b3f
+Size: 6352
+SHA256: deea3c3e7671f0cfd5adbb852041c1ebbd62e6550077e618c04521017064aa09
+SHA1: af24bf0200268677ce5fa627c8240031c2a2b00e
+MD5sum: 2bbab2f5632a1ea675a1f10305c773f3
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-rgbd-camera
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-rgbd-camera
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-rgbd-camera_6.9.0-1~jammy_all.deb
+SHA512: 8f86650091da55fece5b44f7b46310b814fd9553432bdb474c475a6860c46864ca2229b2118a8d4f2f96c95a534596ffd7ea4aa73fd45511c2bd2054d3607901
+Size: 6348
+SHA256: 9cdbe05c0c8b7495092926e35b6adb4128ae1a6f92127b39042dfd019573fc8c
+SHA1: 419549608b9c5bc251580c632e82724625e7a316
+MD5sum: e94e991f550ffcc61d7dddfe1c3cae21
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-rgbd-camera-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-rgbd-camera-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-rgbd-camera-dev_6.9.0-1~jammy_all.deb
+SHA512: c7f11a9e532823c424aecfa3278aea0d0212184f9461babdbd0cd74536061d8fdced8cea1cbe3f49b2386a340064cb990ad2230b23cd384403ed146bab66a963
+Size: 6364
+SHA256: 7fb3808187ddb00fc67ddf9fc6c0163ddd28c738c92d1971b2d97eaa5cce919f
+SHA1: cae4679bdb349fb7bf927d6a4b9a91fea4c64cac
+MD5sum: 8a642ab5a7b889175970db5bee6ec654
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-segmentation-camera
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-segmentation-camera
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-segmentation-camera_6.9.0-1~jammy_all.deb
+SHA512: afbdea24905e5643ca4afb5ed038bf7683499eab7d9405f3dff2915e02815fba422ab24c9e19230da0c276bbf97cbe05d1f6794c0bde97bf424413c331b55555
+Size: 6356
+SHA256: 0404a5c793d404999bb7bbcc2a39c4b43c6eff05a90295c63042a05cb00334c3
+SHA1: 35235bd2ef18a617235a48dcd169c9ccbf576e96
+MD5sum: e07f51e2d8ed72277f7a0b5bf2a1118d
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-segmentation-camera-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-segmentation-camera-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-segmentation-camera-dev_6.9.0-1~jammy_all.deb
+SHA512: 3a919e597abea4a186adcefa018c2d1405c95f993bc4bd3ee9e820327c1040b7d5cdf2b810be297102b6fd00dc2f266b5636561b913b071c51e0daed319dcba1
+Size: 6360
+SHA256: bf5b970314c2f56d3bd60acf9f2ee4fd79a47d76f18c5d6ad24ed310e0d8d891
+SHA1: 960fa04a5cf71c28dd008ab87597f373f15515d0
+MD5sum: 4744e6bfd9be82f1c5159a1fa7dc81ef
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-thermal-camera
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-thermal-camera
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-thermal-camera_6.9.0-1~jammy_all.deb
+SHA512: ff53ee5b94797f121b0c1e60ac48443f397d45b70cfea0bb16322c6f31bb20be6504929e074ebd4bff7bf642b2004bcdcebcfe89de415b7c2f8cc35a4b3a4460
+Size: 6356
+SHA256: de1f5471aa5f263cfcad53a92c2183190a1aa77e185dda548ff9823232008213
+SHA1: e4549801f00b148c470a6ebf44bdf821b4405ceb
+MD5sum: 73917b2bda6bdc4ba3a11364d4dd88cf
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sensors6-thermal-camera-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 23
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-sensors6
+Version: 6.9.0-1~jammy
+Depends: libignition-sensors6-thermal-camera-dev
+Filename: pool/main/i/ignition-sensors6/libgz-sensors6-thermal-camera-dev_6.9.0-1~jammy_all.deb
+SHA512: 288c0704e14fadb4879e397052ea5d2bb51e004b04933aa8ab8e5f3ca050d6e36460055781c4583223ba5b0310a992150bb2406b6ec442ecc52a448aa90eecd0
+Size: 6368
+SHA256: 16ff82bd996a269f8edbef681afce9b4358a62dc6be154202fad059758d73d74
+SHA1: a3bfc4a659d6db03a753f4704b2907ed59db7609
+MD5sum: ce1c4cca4e41e63cd7f71134a0692162
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sim6
+Priority: optional
+Section: oldlibs
+Installed-Size: 26
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-gazebo6
+Version: 6.18.0-1~jammy
+Depends: libignition-gazebo6 (= 6.18.0-1~jammy)
+Filename: pool/main/i/ignition-gazebo6/libgz-sim6_6.18.0-1~jammy_all.deb
+SHA512: 4644f9f27d20aa10effffa95fe0b9424193360f6843477c40b2f71ad7ae9d4a5ed9d5a6c7660294cb69e986d1561d7f131db3c1bd2c890f6643861ed624c3e74
+Size: 7328
+SHA256: 530ee7eecd4d0db6a09ae23366441d85d087f7cbfecca3debdf15c99a1cdf9cf
+SHA1: 216d4f2ed11cedcdfd22e1089d4014676dce05f8
+MD5sum: f7b9b357419b2405d0186f2d2cca5530
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sim6-dbg
+Priority: optional
+Section: oldlibs
+Installed-Size: 26
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-gazebo6
+Version: 6.18.0-1~jammy
+Depends: libignition-gazebo6-dbg (= 6.18.0-1~jammy)
+Filename: pool/main/i/ignition-gazebo6/libgz-sim6-dbg_6.18.0-1~jammy_all.deb
+SHA512: 93cf2f41f859c2c49453d6ee313fb8d5652f61870cdb2fd57ee922b69fb4bc3a1a8e8a4ea5d229a9f4ed39fa3607abe8e9de0d4633683f70814b54ce2a49e0a4
+Size: 7340
+SHA256: 5be2fbae9754da520d57afd90a8e710baf8077e1b15bca1591f6cc22492b2b04
+SHA1: 81c59740ca9c2cc492a79892013f0062a57cfe0f
+MD5sum: f99e9280509c4975c36e4ea42884a0e4
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sim6-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 26
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-gazebo6
+Version: 6.18.0-1~jammy
+Depends: libignition-gazebo6-dev (= 6.18.0-1~jammy)
+Filename: pool/main/i/ignition-gazebo6/libgz-sim6-dev_6.18.0-1~jammy_all.deb
+SHA512: 79445f82c8c1b7abbb80520b4b8fa7b49debe44081b8d65ff04cc7d55b7776faedd36e06923839ddfa9e0d7253da3d325b4f308b8ea664856666e6cfdd773eb0
+Size: 7340
+SHA256: 8bd1f9527577b051d6d69439fd1112a95b64e1e71545e33087e4595d4b289146
+SHA1: d801df6b6d679bb13b8e14fe24d41662c3fa4cff
+MD5sum: 9d7e76c67bd2863be98e7dd17d8a01bd
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-sim6-plugins
+Priority: optional
+Section: oldlibs
+Installed-Size: 26
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-gazebo6
+Version: 6.18.0-1~jammy
+Depends: libignition-gazebo6-plugins (= 6.18.0-1~jammy)
+Filename: pool/main/i/ignition-gazebo6/libgz-sim6-plugins_6.18.0-1~jammy_all.deb
+SHA512: 195e49f7921e4766f7759071f2bc6575791733a6fd4862f4eb8d889bf4462608dc600de4b3bda015cb56071ed75efdeff8aa721653ae9091ba0c28990f0d2717
+Size: 7340
+SHA256: 3eacd96dd03301222468675ac9763940ba8dd02956dffbe8c4f7e5120fa494e4
+SHA1: 29d3e1fd8faf32607de7c65e95883125143123e5
+MD5sum: 5a9f96ab2f5706e0329508faff4c9f41
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-tools-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 8
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-tools
+Version: 1.5.0-1~jammy
+Depends: libignition-tools-dev
+Filename: pool/main/i/ignition-tools/libgz-tools-dev_1.5.0-1~jammy_all.deb
+SHA512: 912ef0b6e41b15c9481fee3300c58d5810ae1349371043ab60ac89875da7d66a96ab848ef0b1627755e65255306ca24784a093f9694525c73f12a1dc2c5fa76c
+Size: 1528
+SHA256: 3d02833933ac9b7ff1df66b03680eb66e582c50eaebdb134b32095b93ee8a3ef
+SHA1: 900a02c8c3cb87ffd2973d436b2909fa88960289
+MD5sum: b2c97c2ad05ff38c84495a3c85c21d84
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: libgz-transport11
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-transport11
+Version: 11.4.2-1~jammy
+Depends: libignition-transport11 (= 11.4.2-1~jammy)
+Filename: pool/main/i/ignition-transport11/libgz-transport11_11.4.2-1~jammy_all.deb
+SHA512: cc58a217aecb81eeb868ad0d34b0b75709424fd54ec1afabc965cf556c0b2f8701bcab416902cb1c1d9062e38ec4b0b04cc3b1e984667e33ed5c55085d2ad8a9
+Size: 2748
+SHA256: 02897ed077bf039888ae5d8abb41141277e9e9743dda61de4ab9d9550239cdba
+SHA1: acccf88237ffdf0cec5e7d24234c07932dba52b3
+MD5sum: 0f0c27ce2958dcd391196da294542fc2
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebo-release/gz-transport
+
+Package: libgz-transport11-core-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-transport11
+Version: 11.4.2-1~jammy
+Depends: libignition-transport11-core-dev (= 11.4.2-1~jammy)
+Filename: pool/main/i/ignition-transport11/libgz-transport11-core-dev_11.4.2-1~jammy_all.deb
+SHA512: 1e1e7362bc4834c40409548c64cf50d441c01bbe4556022317050a62b6e8a78442de54f4d079d7b7ade420fa3eafce77f70830222b9917c8ce1307fbbb771741
+Size: 2764
+SHA256: 7e71d6be52c55a0b639596d662722b46a7ff925c53c5d7d5b875b30725604ec7
+SHA1: 780597e58ccbec43ed196ccfc71b75939ca1fb2b
+MD5sum: c713254e2303e9fe98cd868091654ed5
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebo-release/gz-transport
+
+Package: libgz-transport11-dbg
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-transport11
+Version: 11.4.2-1~jammy
+Depends: libignition-transport11-dbg (= 11.4.2-1~jammy)
+Filename: pool/main/i/ignition-transport11/libgz-transport11-dbg_11.4.2-1~jammy_all.deb
+SHA512: e29cfabe2de1084d820eee3b4692e5dc08536b0f84408552a027f7c9eb82a78d405f023f98d86e056754bc3b60122fdd2024f94ff7b15fba95b913f6647d4b24
+Size: 2756
+SHA256: 9c56df52a1fc582c0cf36f20f03ef7fc0962949010047fdbc712b52a37839fb1
+SHA1: 6a07a60db1cfadf43f63913e5e8b5ae673f833bc
+MD5sum: 78a2e74c101a192fcbea2a3cfb6ab915
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebo-release/gz-transport
+
+Package: libgz-transport11-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-transport11
+Version: 11.4.2-1~jammy
+Depends: libignition-transport11-dev (= 11.4.2-1~jammy)
+Filename: pool/main/i/ignition-transport11/libgz-transport11-dev_11.4.2-1~jammy_all.deb
+SHA512: ad854fa8061bfec75e3ca12681f8bf9b455a9791f2fde7ae1119898f45538d84269e01a06549cc583b43f4f1dd25fa4b6c761c8806ddb9131568f133f0535767
+Size: 2756
+SHA256: 14bb1f3c983d4a30547960ca798a5e3a7442b302eb71ad6978718a023d0812cf
+SHA1: e47a62fbc9f30348b6374eefda3f4da7c2f02557
+MD5sum: f71643c887fb7a4d1d33034ec91456d5
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebo-release/gz-transport
+
+Package: libgz-transport11-log
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-transport11
+Version: 11.4.2-1~jammy
+Depends: libignition-transport11-log (= 11.4.2-1~jammy)
+Filename: pool/main/i/ignition-transport11/libgz-transport11-log_11.4.2-1~jammy_all.deb
+SHA512: 11841b3067d2527177e98a86fe236af01edc0dab0c5a0ad03990a864a5034e98910aa75c4f60fd8eafb70ffe473878a648f7cbc3df952e30d9b7e1de29cc0e34
+Size: 2760
+SHA256: c6abff47d4d842c89c8fb43559181bea2abdbeb8c941145eb3e500eb14133f8d
+SHA1: 2bd1c7d97627242c8df65c40658e1ca01327d0e9
+MD5sum: 89acb5a3edd95d80f1a60cb1dd8fc8de
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebo-release/gz-transport
+
+Package: libgz-transport11-log-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-transport11
+Version: 11.4.2-1~jammy
+Depends: libignition-transport11-log-dev (= 11.4.2-1~jammy)
+Filename: pool/main/i/ignition-transport11/libgz-transport11-log-dev_11.4.2-1~jammy_all.deb
+SHA512: 2664f927f549b097cf666d373bdac58b4b62aabd61986e60f9e2bb6b4cf2997513487bf3889d051c504b920e0e31de0348fc1a1fd7fe6aea6df341d766490329
+Size: 2760
+SHA256: bc0f9907fe882c5fecbeee0f0bbd916c9b27e6055709c35121211e4dd9aa88af
+SHA1: 3e73727053f1bcf7b2c5ccfc5e4c4416da1b5a76
+MD5sum: a701a87e3570e34753d7388d73b9b639
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebo-release/gz-transport
+
+Package: libgz-transport11-parameters
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-transport11
+Version: 11.4.2-1~jammy
+Depends: libignition-transport11-parameters (= 11.4.2-1~jammy)
+Filename: pool/main/i/ignition-transport11/libgz-transport11-parameters_11.4.2-1~jammy_all.deb
+SHA512: b92909a99c011fa8cdc25856c7beea452ebacc6c6f0987c589e3301764a43c52124f9aa4f65246db8d30fd339236eee322764217e5b4fcf5654b9c464a275703
+Size: 2764
+SHA256: 46a19de8b95c53331e098130b96428aa0664a03f15b8d52843fadd8f25e6f3d2
+SHA1: caef1e2658f860d0f2dec8d10e6c2ce79b128b8a
+MD5sum: 4c44e01ffba28e9fecd0da1c813e5fe0
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebo-release/gz-transport
+
+Package: libgz-transport11-parameters-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-transport11
+Version: 11.4.2-1~jammy
+Depends: libignition-transport11-parameters-dev (= 11.4.2-1~jammy)
+Filename: pool/main/i/ignition-transport11/libgz-transport11-parameters-dev_11.4.2-1~jammy_all.deb
+SHA512: e8488b3fcabf0a02cb53d46776b71618e8d7a9769a5da407de28d5f75bf614c4fc92aadabc0ce312a98442175bac5c335c917d3a17b8d1e7489fad7c3a4b7fdf
+Size: 2772
+SHA256: 2132d2e02b30424e01ff3c373e97f564c2e23bafc002f9b8717f778a09f1a59f
+SHA1: 6a4238c01696fb76298706c1283c147dbbde9a32
+MD5sum: 595dc07860ccd449a4c5a77a9369cdce
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebo-release/gz-transport
+
+Package: libgz-utils1
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-utils1
+Version: 1.5.1-1~jammy
+Depends: libignition-utils1 (= 1.5.1-1~jammy)
+Filename: pool/main/i/ignition-utils1/libgz-utils1_1.5.1-1~jammy_all.deb
+SHA512: 5ec0178021e830ced00c5a6f559cd857f2587831764df06966ea2e3fe2ac4b1bbb7d43e3f401986539a78a286474f81cfdd70f7da775a12236786677b762d763
+Size: 2600
+SHA256: 6f34a146967286cca44662c460a7762369e031fdcd5c2d01503169a1e58ca57d
+SHA1: b91e6dec51a29fde0216e24d39bfaacc4d7744fa
+MD5sum: 79fbf8990725a50c61e67c41cdd6ad75
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-utils
+
+Package: libgz-utils1-cli-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-utils1
+Version: 1.5.1-1~jammy
+Depends: libignition-utils1-cli-dev (= 1.5.1-1~jammy)
+Filename: pool/main/i/ignition-utils1/libgz-utils1-cli-dev_1.5.1-1~jammy_all.deb
+SHA512: e4b83c906a136f77ba900ba401824948c668157b50761ed0453bda4855846392c818ddb27fa5bb21cbd19cf9b2cf6cc9e5ebb41c127f2a11c9175d63aa29bbf9
+Size: 2620
+SHA256: 03b67bf722b029f7dea53daf5d79adf1bd720d1ce6d71e29963ca4b38f36e87f
+SHA1: 803d6ac07a821dce26c6df8519e846a2b9c48fe7
+MD5sum: 98e4c7eaff9a5c4fd7165abe11dcc9a3
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-utils
+
+Package: libgz-utils1-dbg
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-utils1
+Version: 1.5.1-1~jammy
+Depends: libignition-utils1-dbg (= 1.5.1-1~jammy)
+Filename: pool/main/i/ignition-utils1/libgz-utils1-dbg_1.5.1-1~jammy_all.deb
+SHA512: e4e7abf51a9b38b20398b62cca0491497a245f2e25659a3a9e82e267e3c7cb6b82f60a1f3c8f70d1fadc8bda91ea65d0ee27985443aad7e4f7c2ff552776d48f
+Size: 2612
+SHA256: 3a78642804a8431e7140b8005055338f7958e68d8cdf80c213dd24e46e001ebf
+SHA1: 2749501fc0ad584db13eea8347847f24d0217b7b
+MD5sum: 560ecb417f9d9d516ea46b9515f00056
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-utils
+
+Package: libgz-utils1-dev
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-utils1
+Version: 1.5.1-1~jammy
+Depends: libignition-utils1-dev (= 1.5.1-1~jammy)
+Filename: pool/main/i/ignition-utils1/libgz-utils1-dev_1.5.1-1~jammy_all.deb
+SHA512: 03c7ff3daed2cc611b9bf9b89ed38c7d3a06830fbf25f0cb0c92b87f908937fd6d1557709f3695893d03f090700a4c8e9059ed44a54d78eec7207c7ddb913495
+Size: 2612
+SHA256: 5a7df01e065a71853b5ef189b56ce98382722435ea483ad2780f12de23e00db5
+SHA1: 950b328eb452992b8a5ebf54f5109daafacd5562
+MD5sum: fc0dfef85529d42b479c92635921de50
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-utils
+
+Package: python3-bloom
+Priority: optional
+Section: python
+Installed-Size: 616
+Maintainer: William Woodall <william@openrobotics.org>
+Architecture: all
+Version: 0.14.4+upstream-1
+Depends: python3:any (>= 3.6~), python3-yaml, python3-empy, python3-packaging, python3-rosdep (>= 0.15.0), python3-rosdistro (>= 0.8.0), python3-vcstools (>= 0.1.22), python3-catkin-pkg (>= 0.4.3), python3 (>= 3.10) | python3-importlib-metadata (>= 3.6), python3 (>= 3.10) | python3-importlib-resources (>= 5.0), python3 (>= 3.11) | python3-tomli (>= 1), python3-tomli-w
+Conflicts: python-bloom
+Filename: pool/main/p/python3-bloom/python3-bloom_0.14.4+upstream-1_all.deb
+SHA512: d83be51436d40dee557e03f78da3e5e246035fb3f3846f1725a7b5d29f29145f0613b5166da548ac9614f0efeabd60c7e897334597335dac4ffe94cec8934a49
+Size: 74512
+SHA256: 0afd19c87420c71c1df030138c05cccdf25c7e5d9e0013a031459f61a3a1efd7
+SHA1: b51a3dbb44d87ee10f0491a5cbff1cc9d3889a82
+MD5sum: c3ca9ff7cdda8af3eeb2dd40cc3ec0b9
+Description: Bloom is a release automation tool.
+ Bloom provides tools for releasing software on top of a git repository and leverages tools and patterns from git-buildpackage. Additionally, bloom leverages meta and build information from catkin (https://github.com/ros/catkin) to automate release branching and the generation of platform specific source packages, like debian's src-debs.
+Homepage: http://www.ros.org/wiki/bloom
+
+Package: python3-catkin-pkg
+Priority: optional
+Section: python
+Installed-Size: 26
+Maintainer: Dirk Thomas <dthomas@osrfoundation.org>
+Architecture: all
+Version: 1.1.1-100
+Depends: python3:any (>= 3.6~), python3-catkin-pkg-modules (>= 1.1.1), python3-dateutil, python3-docutils
+Conflicts: catkin, python-catkin-pkg
+Filename: pool/main/p/python3-catkin-pkg/python3-catkin-pkg_1.1.1-100_all.deb
+SHA512: 0afbd3f0751a6fa7e2e8d483f83c16aee286dd4730f1575aeac4f9c9f492bdbefebb542b8a621aaffd2cf09704985a5d394fd8accfce3b9bf24d8c834b173d4a
+Size: 3916
+SHA256: 6aa952b5b2a26f45d3cae5eb6df52f678689db573a8a6947cabb9b5bef4feef7
+SHA1: d6df3109d0a97fe3be7efe1dfcc37c770a25a0d7
+MD5sum: a7f2acb10567b27fb332c1be4a44853f
+Description: catkin package library
+ Library for retrieving information about catkin packages.
+Homepage: http://wiki.ros.org/catkin_pkg
+
+Package: python3-catkin-pkg-modules
+Priority: optional
+Section: python
+Installed-Size: 254
+Maintainer: Dirk Thomas <dthomas@osrfoundation.org>
+Architecture: all
+Version: 1.1.1-1
+Replaces: python3-catkin-pkg (<< 0.3.0)
+Depends: python3:any (>= 3.6~), python3-dateutil, python3-docutils, python3-pyparsing, python3-packaging
+Conflicts: catkin, python3-catkin-pkg (<< 0.3.0)
+Filename: pool/main/p/python3-catkin-pkg-modules/python3-catkin-pkg-modules_1.1.1-1_all.deb
+SHA512: 3019dde1ff14baa19af7858eeede488140163d3c2d88efa4ff7079ba0eebabd94171be79314359c582a5495e78484d6890e58902d46e69305a8b82bc2984adfb
+Size: 43428
+SHA256: 0bffe122ad0a894254468b1fba88a175c961f755dc9895a3a6f33c1683d0e020
+SHA1: 868c7b3fbd9c960d3e3143f55b5b257739aa839a
+MD5sum: 96cab0fcfca085bfe3856b5be6ee2524
+Description: catkin package library
+ Library for retrieving information about catkin packages.
+Homepage: http://wiki.ros.org/catkin_pkg
+
+Package: python3-colcon-alias
+Priority: optional
+Section: python
+Installed-Size: 37
+Maintainer: Scott K Logan <logans@cottsay.net>
+Architecture: all
+Version: 0.1.1-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.17.0), python3-filelock, python3-yaml
+Conflicts: python3-colcon-mixin (<= 0.2.2)
+Filename: pool/main/p/python3-colcon-alias/python3-colcon-alias_0.1.1-100_all.deb
+SHA512: 1d0ee468613b4ba6aa8f32d482e04191b76750309e08cb4ed023f25b9b9400fc4abe9a0834b7602a7f75969fd869ce3c4427cbb3ad8d912d609b45d49ed2c549
+Size: 6372
+SHA256: 4496347f1a4a017e4fc602b0f2272fe8430d5aa869434aecb1c7e411fe3996a4
+SHA1: 925c778f82cdff2f8f7eb535a7db41c7bb83aad4
+MD5sum: 0b28afb70efa16f7bf260ee91c40562b
+Description: Extension for colcon to create and modify command aliases.
+ colcon-alias
+ ============
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to create and modify command aliases.
+ .
+ Aliases condense any number of colcon command invocations made up of a verb followed by all associated arguments down to another 'alias' verb. When invoking the alias verb, additional arguments can be appended to the original invocations.
+ .
+ An example alias called 'bat', short for 'build and test'::
+ .
+     $ colcon alias bat --command build --command test
+     Registered command list for alias 'bat':
+       build
+       test
+     $ colcon bat --packages-select colcon-alias
+     Running command alias: colcon build --packages-select colcon-alias
+     ...
+     Running command alias: colcon test --packages-select colcon-alias
+     ...
+ .
+ Another example, an alias for building specific packages::
+Homepage: https://github.com/colcon/colcon-alias/
+
+Package: python3-colcon-argcomplete
+Priority: optional
+Section: python
+Installed-Size: 39
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.3.3+upstream-1
+Depends: python3:any (>= 3.6~), python3-argcomplete, python3-colcon-core
+Filename: pool/main/p/python3-colcon-argcomplete/python3-colcon-argcomplete_0.3.3+upstream-1_all.deb
+SHA512: 792a3999d94d69c2b08f962d2388ee0efd6b0240e5e41b25213e8139796cb2ee336f455db52dfd95b0c344db8ce5dc53372ddebd3004c46ff8edfc10e7fd6113
+Size: 5500
+SHA256: 1e3b542821afb538f18f1f76dbf96587eeab962d2405b3c82253b3935acf56c4
+SHA1: aced430318054253943932f11c2bc07ff0ff422c
+MD5sum: 35f4d112cd594304511b127a5653ac79
+Description: Completion for colcon command lines using argcomplete.
+ colcon-argcomplete
+ ==================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to provide command line completion using `argcomplete <https://github.com/kislyuk/argcomplete>`_.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-bash
+Priority: optional
+Section: python
+Installed-Size: 37
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.5.0-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.12.0)
+Filename: pool/main/p/python3-colcon-bash/python3-colcon-bash_0.5.0-100_all.deb
+SHA512: 08070668cf1a7de0e5076574d3d04ba9322ccc24077ed87ca3d7921f61eb39ce8c88e1bb41a7c30647eda0eb5fd94b24ef9aee4236d3af1a7e4ba8329b6b581b
+Size: 5620
+SHA256: f9be2fabed8af19f33c53b1778ea0900e6f6f094062c2ce799167470de4b180e
+SHA1: d3a748e045d57662d1ca2c1728b19a216cb4d599
+MD5sum: b3905304459b3bbcab610009c7bf9471
+Description: Extension for colcon to provide Bash scripts.
+ colcon-bash
+ ===========
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to provide `Bash <https://www.gnu.org/software/bash/>`_ scripts.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-bazel
+Priority: optional
+Section: python
+Installed-Size: 48
+Maintainer: Mickael Gaillard <mick.gaillard@gmail.com>
+Architecture: all
+Version: 0.1.0-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.3.9), python3-colcon-library-path, python3-pyparsing
+Filename: pool/main/p/python3-colcon-bazel/python3-colcon-bazel_0.1.0-100_all.deb
+SHA512: 2021cc16313f39ebbd0fd202d81059634a8067126cade0b45d703071d6049149ad755e73a4a9bc4d7f62f737d94d375a08a5d2106e322a537428eedc5d1acc89
+Size: 8012
+SHA256: 8cee3f30afbaf74303497a26f54e2787ff7eae24c50edd090aaeb35a40ae25ea
+SHA1: ee04355e077bdc01b1647f1e3d555afd46d6a206
+MD5sum: e3ed2f81f8a133864f078f707d9080bd
+Description: Extension for colcon to support Bazel packages.
+ colcon-bazel
+ =============
+ .
+ [![Travis CI](https://travis-ci.org/colcon/colcon-bazel.svg?branch=master)](https://travis-ci.org/colcon/colcon-bazel)
+ [![AppVeyor](https://ci.appveyor.com/api/projects/status/github/colcon/colcon-bazel?svg=true&branch=master)](https://ci.appveyor.com/project/Theosakamg/colcon-bazel)
+ [![codecov](https://codecov.io/gh/colcon/colcon-bazel/branch/master/graph/badge.svg)](https://codecov.io/gh/colcon/colcon-bazel)
+ [![PyPI version](https://img.shields.io/pypi/v/colcon_bazel.svg)](https://pypi.python.org/pypi/colcon_bazel/)
+ .
+ An extension for [colcon-core](https://github.com/colcon/colcon-core) to support [Bazel](https://bazel.build) projects.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-cargo
+Priority: optional
+Section: python
+Installed-Size: 58
+Maintainer: Easymov Robotics <dev@easymov.fr>
+Architecture: all
+Version: 0.2.0+upstream-1
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.19.0), python3 (>= 3.11) | python3-tomli (>= 1) | python3-toml
+Filename: pool/main/p/python3-colcon-cargo/python3-colcon-cargo_0.2.0+upstream-1_all.deb
+SHA512: b209f10fc1f5b0677f02f7b41fd8fa71708b8c09d1cf2820fbde016988d669ba22e51f85fa88618f95770acce2e68b486d65ad3f2bbf9abc47c272b3e05bc142
+Size: 9932
+SHA256: 3a5768ac225561d9b90c2b6d3acdfa9e82d63abba6f9b391a9a549d3bf958b33
+SHA1: 7f8bf616963a79a60807eeee2a489b491fd826c6
+MD5sum: d9c706265fe81a2bfd49c8995cbfc9b0
+Description: Extension for colcon to support cargo packages.
+ # colcon-cargo
+ .
+ [![CI](https://github.com/colcon/colcon-cargo/actions/workflows/ci.yaml/badge.svg?branch=main&event=push)](https://github.com/colcon/colcon-cargo/actions/workflows/ci.yaml?query=branch%3Amain+event%3Apush)
+ .
+ An extension for [colcon-core](https://github.com/colcon/colcon-core) to
+ support Rust projects built with Cargo.
+ .
+ ## Install
+ ```sh
+ $ pip3 install --user --upgrade git+https://github.com/colcon/colcon-cargo.git
+ ```
+ .
+ ## Usage / Minimal example
+ .
+ <details>
+ <summary>Build a sample workspace</summary>
+ <br>
+ .
+ ```sh
+ $ mkdir ws/
+
+Package: python3-colcon-cd
+Priority: optional
+Section: python
+Installed-Size: 32
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.2.1-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.4.1), python3-colcon-package-information
+Filename: pool/main/p/python3-colcon-cd/python3-colcon-cd_0.2.1-100_all.deb
+SHA512: 083d0e9c8977689ee2a241c6eeb1b25f8018880f93f8b7e900608e023ed4d10d707ed65487fd7b24bffabadcb33dea10fa07bef07ec933ccdbe441fab9ac9151
+Size: 4676
+SHA256: 1a8e539d3bf2f98e74e2082e2532754b6f8f3e333f8f94210591444b901033b5
+SHA1: 651a0ed9c05c868dc7ce0b04c2ff7575d92dcd58
+MD5sum: 4f1f87f6ebf9d8df5db070301f7acf75
+Description: A shell function for colcon to change the current working di
+ colcon-cd
+ =========
+ .
+ A shell function for `colcon-core <https://github.com/colcon/colcon-core>`_ to change the current working directory.
+ .
+ See the `documentation <https://colcon.readthedocs.io/en/released/user/installation.html#quick-directory-changes>`_ on how to use it.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-clean
+Priority: optional
+Section: python
+Installed-Size: 57
+Maintainer: Ruffin White <roxfoxpox@gmail.com>
+Architecture: all
+Version: 0.2.1-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.5.2), python3-scantree
+Filename: pool/main/p/python3-colcon-clean/python3-colcon-clean_0.2.1-100_all.deb
+SHA512: eacdee5992f1d45e5b63ccefd4840fe1b6198789dea046e15a4dc4e49a762c6f432fd2e5c01b5444b9cce73edeb39c6cc3433645653e684632a9a6ec0fd0596c
+Size: 10044
+SHA256: d5ebbaa7322830bcebbe134cc66b0526c887d8a69534e3e15698c1aace8b7c88
+SHA1: 512dfa88978146432895a1fa27b24e01e6140782
+MD5sum: 7be6eebe2ba15da04e54cdb77da22088
+Description: Extension for colcon to clean package workspaces.
+ # colcon-clean
+ .
+ [![GitHub Workflow Status](https://github.com/colcon/colcon-clean/actions/workflows/ci.yaml/badge.svg?branch=master&event=push)](https://github.com/colcon/colcon-clean/actions/workflows/ci.yaml?query=branch%3Amaster+event%3Apush)
+ [![Codecov](https://codecov.io/gh/colcon/colcon-clean/branch/master/graph/badge.svg)](https://codecov.io/gh/colcon/colcon-clean)
+ .
+ An extension for [colcon-core](https://github.com/colcon/colcon-core) to clean package workspaces. Enables cleaning of various colcon paths, such as build or install folders, for either the entire workspace or for selected packages with advanced path globing options. In conjunction with [colcon-package-selection](https://github.com/colcon/colcon-package-selection), this extension can help maintain hygienic build environments while leveraging persistent workspaces for caching by allowing users to finely remove stale artifacts, preserving what can be cached during software development. For example, when pulling various changes into a local workspace to review pull requests, this extension can be used to wipe only the build and install paths for affected packages, ensuring subsequent builds are not cross contaminated from previous jobs.
+ .
+ The extension works by providing a convenient wrapper around filesystem deletion, allowing users to specify at which base paths to be cleaned (`build`, `install`, `log`, `test_result`), at what level cleaning should take place (global workspace or per package), and if specified what exact files should (or should not) be removed.
+ .
+ .
+ ## Quick start
+ .
+ Setup, build and test an example colcon workspace:
+ ```
+ mkdir -p ~/ws/src && cd ~/ws
+ wget https://raw.githubusercontent.com/colcon/colcon.readthedocs.org/main/colcon.repos
+ vcs import src < colcon.repos
+ colcon build
+ colcon test
+ ```
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-cmake
+Priority: optional
+Section: python
+Installed-Size: 88
+Maintainer: Dirk Thomas, Michel Hidalgo <web@dirk-thomas.net, michel@ekumenlabs.com>
+Architecture: all
+Version: 0.2.30+upstream-1
+Depends: python3:any (>= 3.6~), cmake, python3-colcon-core (>= 0.5.6), python3-colcon-library-path, python3-colcon-test-result (>= 0.3.3), python3-packaging
+Filename: pool/main/p/python3-colcon-cmake/python3-colcon-cmake_0.2.30+upstream-1_all.deb
+SHA512: c6dedc9dbfe73b186f1e619883deab4d8bc1a438f92339ed8736c5ec927746b0c3850827636e7cd22ce8bf3c7246f9e69fd38d93c36c6d6f1799a01b278225f0
+Size: 15532
+SHA256: 4148c88b691292007fd56668fd8fbabbb7b00f42c53a15530874c5679adec1d3
+SHA1: 4fe2167310a7e554d598cd903587e32294d3933c
+MD5sum: bdb11b52aac77b30cf455459e2d0323d
+Description: Extension for colcon to support CMake packages.
+ colcon-cmake
+ ============
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to support `CMake <https://cmake.org>`_ projects.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-common-extensions
+Priority: optional
+Section: python
+Installed-Size: 21
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.3.0-100
+Depends: python3:any (>= 3.6~), python3-colcon-argcomplete, python3-colcon-bash, python3-colcon-cd, python3-colcon-cmake, python3-colcon-core, python3-colcon-defaults, python3-colcon-devtools, python3-colcon-library-path, python3-colcon-metadata, python3-colcon-notification, python3-colcon-output, python3-colcon-package-information, python3-colcon-package-selection, python3-colcon-parallel-executor, python3-colcon-powershell, python3-colcon-python-setup-py, python3-colcon-recursive-crawl, python3-colcon-ros, python3-colcon-test-result, python3-colcon-zsh
+Recommends: python3-colcon-override-check
+Filename: pool/main/p/python3-colcon-common-extensions/python3-colcon-common-extensions_0.3.0-100_all.deb
+SHA512: ba85cea8622892e10b5dabac50080ad37aa22dcd3db8043120828c721dc93d7e6f630506a10013acc1ca76a82219240a46aed6c7559b3744c731c15eba65b984
+Size: 2972
+SHA256: ee1b13abda1bc6c85509c844cf19103512577df26d0a7cf6841cae990dbd50ee
+SHA1: cf6094df34776018fd0ee9dc039b71c490e950b3
+MD5sum: ab1c7b6b357124ac7c06206178176b1d
+Description: Meta package aggregating colcon-core and common extensions.
+ colcon-common-extensions
+ ========================
+ .
+ A meta package aggregating `colcon-core <https://github.com/colcon/colcon-core>`_ as well as a set of common extensions.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-core
+Priority: optional
+Section: python
+Installed-Size: 516
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.21.3+upstream-1
+Replaces: colcon
+Depends: python3:any (>= 3.6~), python3-distlib, python3-empy, python3-packaging, python3-pytest, python3-setuptools (<= 80), python3 (>= 3.8) | python3-importlib-metadata, python3 (>= 3.11) | python3-tomli (>= 1) | python3-toml
+Recommends: python3-pytest-cov
+Suggests: python3-pytest-repeat, python3-pytest-rerunfailures
+Filename: pool/main/p/python3-colcon-core/python3-colcon-core_0.21.3+upstream-1_all.deb
+SHA512: 76f62ed7f0a94d907ab5b5cef95677d5aa820b65512d7abc9b00f5cc2c3c3775292892a071a40a0cd812afc0bf5118a2d9855b887c0c929a46aa168fd95a3679
+Size: 78740
+SHA256: e4af4d13e5ea8e58bac13334a8ad54be48360896547e20a8a3fd97a342af3969
+SHA1: b7d0b7f770d21154fe3cdf62ccff18f3a4c4856f
+MD5sum: 15da3fa8d5f2b3a7d23d239572d924d9
+Description: Command line tool to build sets of software packages.
+ colcon - collective construction
+ ================================
+ .
+ ``colcon`` is a command line tool to improve the workflow of building, testing and using multiple software packages.
+ It automates the process, handles the ordering and sets up the environment to use the packages.
+ .
+ For more information see `colcon.readthedocs.io <https://colcon.readthedocs.io>`_.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-coveragepy-result
+Priority: optional
+Section: python
+Installed-Size: 40
+Maintainer: Christophe Bedard <bedard.christophe@gmail.com>
+Architecture: all
+Version: 0.0.8-100
+Depends: python3:any (>= 3.6~), python3-colcon-core, python3-coverage
+Filename: pool/main/p/python3-colcon-coveragepy-result/python3-colcon-coveragepy-result_0.0.8-100_all.deb
+SHA512: 9fdc3f7c20d952def9932a4dd60a7a4759bf19f00fad5a30ba64047e64ebd33ebc11e27738f34be0801f131c7f46bd403c9d7632f4727d5388d029e8d42fb680
+Size: 6472
+SHA256: 6e588aad2b3db1c13a1eb7b2823b93db83b6bc921fb21cd83baac16edd9ddf32
+SHA1: f961a63aac8e90bbe45377e664b00a12ee23a506
+MD5sum: c027eb151caaed3af51fb658289aa546
+Description: colcon extension for collecting coverage.py results
+ # colcon-coveragepy-result
+ .
+ [![PyPI](https://img.shields.io/pypi/v/colcon-coveragepy-result)](https://pypi.org/project/colcon-coveragepy-result/)
+ [![GitHub Action Status](https://github.com/colcon/colcon-coveragepy-result/workflows/Test/badge.svg)](https://github.com/colcon/colcon-coveragepy-result/actions)
+ .
+ A [colcon](https://colcon.readthedocs.io/) extension for collecting [coverage.py](https://coverage.readthedocs.io/en/stable/) results.
+ .
+ ## Usage
+ .
+ 1. Build packages with coverage, e.g. using a [colcon mixin](https://colcon.readthedocs.io/en/released/reference/verb/mixin.html) for [coverage](https://github.com/colcon/colcon-mixin-repository/blob/master/coverage.mixin)
+    ```shell
+    $ colcon build --mixin coverage-pytest
+    ```
+ 1. Test packages with coverage, again using a mixin
+    ```shell
+    $ colcon test --mixin coverage-pytest
+    ```
+ 1. Collect coverage results
+    ```shell
+    $ colcon coveragepy-result
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-defaults
+Priority: optional
+Section: python
+Installed-Size: 34
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.2.9+upstream-1
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.12.0), python3-yaml
+Filename: pool/main/p/python3-colcon-defaults/python3-colcon-defaults_0.2.9+upstream-1_all.deb
+SHA512: b5a8fe234cf02a691d53fb5cadf5bc10f5066c7a947617d63768989a26b525f1b6921f2c11438508b3876096219005e8c35e428341cf3e27a6327ce812eb2448
+Size: 5776
+SHA256: ac69a0545b8fbd380d741232e8c0d088d83b2d5cf2cbd34c51728ba9204c57bf
+SHA1: 81e48f4f74315b33c60e65fd4b9ca884fce3206e
+MD5sum: e930d3135d951e5c602a2e8d7d34d667
+Description: Extension for colcon to read defaults from a config file.
+ colcon-defaults
+ ===============
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to provide custom default values for the command line arguments from a configuration file.
+ .
+ For more information about the format of the configuration file see `colcon.readthedocs.io <http://colcon.readthedocs.io/en/released/user/configuration.html#defaults-yaml>`_.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-devtools
+Priority: optional
+Section: python
+Installed-Size: 33
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.3.0-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.13.0), python3-packaging
+Filename: pool/main/p/python3-colcon-devtools/python3-colcon-devtools_0.3.0-100_all.deb
+SHA512: aafe30a14df78f5d9dab6888fa9f54764828d4bd6d669fcdf754d51c2a33e5934eb209f6dd04405fb33d12b5fdcabb578e88d0c22ff0095ad77c4bfbc0c09b47
+Size: 4856
+SHA256: 3d0e55f174253368b028573f229676f47b1cef8c73aca26bda671c07799b0fce
+SHA1: 0566bd6300d37c6b1400adf6eb6b57e14c911c2f
+MD5sum: 17e96392c3e7defbec13c111b2e00ad6
+Description: Extension for colcon to provide information about all extens
+ colcon-devtools
+ ===============
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to provide information about the plugin system.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-ed
+Priority: optional
+Section: python
+Installed-Size: 31
+Maintainer: Chen Bainian <chenbn@artc.a-star.edu.sg>
+Architecture: all
+Version: 0.3.0-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.5.2)
+Filename: pool/main/p/python3-colcon-ed/python3-colcon-ed_0.3.0-100_all.deb
+SHA512: 266010d4d4707be2bcd5477fc6128db33decd44598432523c943074e03c6b9e6fded647ea74a14249db9bff7fab016cd967a3bc82fc889dda15ac4a733a368c0
+Size: 5024
+SHA256: 056a595d0daa0951811aab2f4ba03829d1dec395d4d4d1852eeec4bbaa76b862
+SHA1: 22f412cf0e4a9f3b10baa1be56d667ea0094be83
+MD5sum: 0e18bca1730f26c57cc5bc8848baeccb
+Description: Extension for colcon to edit file in directories.
+ colcon-ed
+ =========
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to edit a file within a package.
+ .
+ See the `documentation <https://colcon.readthedocs.io/en/released/reference/verb/edit.html>`_ on how to use it.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-hardware-acceleration
+Priority: optional
+Section: python
+Installed-Size: 182
+Maintainer: Víctor Mayoral-Vilches <victor@accelerationrobotics.com>
+Architecture: all
+Version: 0.8.0-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.7.1)
+Filename: pool/main/p/python3-colcon-hardware-acceleration/python3-colcon-hardware-acceleration_0.8.0-100_all.deb
+SHA512: c398b1f8cc96d2a7002a1ae128bc1519a1a2ab5c9afb4cdc0e2c45740b9de141dc5ed380c099da7034ef07c542a5b9ba15a319173e10a7880e4784cd043fc468
+Size: 26240
+SHA256: 6fbb4aedc1b24d04b38e494cae2a16e083f6be2dfd924e6dd7e24c69674dd992
+SHA1: 13318e02db18c2c4b44a6ff2d4587700d9d43fbf
+MD5sum: 51b44b046ebd1231477ef1b4d5dd92cb
+Description: Extension for colcon to include hardware acceleration
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-installed-package-information
+Priority: optional
+Section: python
+Installed-Size: 42
+Maintainer: Scott K Logan <logans@cottsay.net>
+Architecture: all
+Version: 0.2.1-100
+Depends: python3:any (>= 3.6~), python3-colcon-core, python3 (>= 3.8) | python3-importlib-metadata
+Filename: pool/main/p/python3-colcon-installed-package-information/python3-colcon-installed-package-information_0.2.1-100_all.deb
+SHA512: f68fc60729de82ac09333af1d10880305f3d4019652a7f3125a96d4dad84d0421eb546baad0afa80e44fff6611173eee680bb1cac70a38931c5796150ef2abe1
+Size: 7680
+SHA256: 892e5bcc87d5ffa69a48a95b4878c8792a1cbd0ae5998570a093ee207ada7739
+SHA1: 8190e9d65045e11d32a47f15f42cfd6bd41d3b11
+MD5sum: 6eea4def3805f6010036ebbb4d8f385c
+Description: Extensions for colcon to inspect packages which have already
+ colcon-installed-package-information
+ ====================================
+ .
+ Extensions for `colcon-core <https://github.com/colcon/colcon-core>`_ to inspect packages which have already been installed.
+ .
+ Overview
+ --------
+ .
+ These colcon extensions provide a mechanism which can be used for getting information about packages outside of the workspace, which have already been built and installed prior to the current operation.
+ In general, it works similarly to and is based on the `PackageDiscoveryExtensionPoint <https://colcon.readthedocs.io/en/released/developer/extension-point.html#packagediscoveryextensionpoint>`_ and `PackageAugmentationExtensionPoint <https://colcon.readthedocs.io/en/released/developer/extension-point.html#packageaugmentationextensionpoint>`_ extensions provided by ``colcon-core``.
+ .
+ Differences
+ -----------
+ .
+ Installed packages don't generally have a single directory which stores the package content and metadata.
+ This set of extensions store the "prefix" under which the package resides rather than the package directory (e.g. ``~/workspace/install`` instead of ``~/workspace/install/share/<package_name>`` or ``~/workspace/src/<package_name>``), meaning many packages will likely share the same ``path`` attribute value.
+ .
+ Recursively crawling an entire system or even selective subdirectories to look for installed packages could be very slow, so this process also deviates from the Discover -> Identify -> Augment pipeline used in ``colcon-core``.
+ Rather than attempting identification on prospective package locations, the discovery phase generally loads a list of installed packages from a database of some kind, such as the file-based colcon index.
+ In some cases, the database might already populate sufficient information on the descriptor to identify the package.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-lcov-result
+Priority: optional
+Section: python
+Installed-Size: 47
+Maintainer: Christophe Bedard <bedard.christophe@gmail.com>
+Architecture: all
+Version: 0.5.3-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.5.6)
+Filename: pool/main/p/python3-colcon-lcov-result/python3-colcon-lcov-result_0.5.3-100_all.deb
+SHA512: 4084eb746497823c28b40fe60ee0b8697a5db0eb61643cdb42a4f472c832cad7ebd24158a41a9a84fdcff35fb4d18bc3efb874cdb970a722346dcb397c238782
+Size: 8540
+SHA256: fd51bbb66f4c2ef50627e902fbba6aec51ecef940c57d8e41a1324c9a2582c98
+SHA1: ba083884c0f37add77633413975aa43c82ba4e55
+MD5sum: 8a0c1b1e029f84e58bb7edea203f2e24
+Description: Extension for colcon to gather test results.
+ colcon-lcov-result
+ ==================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to provide aggregate
+ coverage results using `LCOV <http://ltp.sourceforge.net/coverage/lcov.php>`_.
+ .
+ LCOV is a graphical front-end for GCC's coverage testing tool
+ `gcov <https://gcc.gnu.org/onlinedocs/gcc/Gcov.html>`_, producing the following
+ coverage metrics:
+ .
+ - Statement coverage
+ - Function coverage
+ - Branch coverage
+ .
+ For more information, see `this paper
+ <http://ltp.sourceforge.net/documentation/technical_papers/gcov-ols2003.pdf>`_
+ and `this Wikipedia page <https://en.wikipedia.org/wiki/Code_coverage>`_.
+ .
+ .
+ Usage
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-library-path
+Priority: optional
+Section: python
+Installed-Size: 26
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.2.1-100
+Depends: python3:any (>= 3.6~), python3-colcon-core
+Filename: pool/main/p/python3-colcon-library-path/python3-colcon-library-path_0.2.1-100_all.deb
+SHA512: c63a3df1db83b51ff98bc355a3b5845a0b72a9b687b36a78caab5714f8d92768529f36a4cd334ed48e9d467402eed248d8fd0e25bbb09856c078f5e3114a0b95
+Size: 3544
+SHA256: d58c8de4234fd5681bd4fe786187ab7a1a448401a45045f65f0eae3a14d06c96
+SHA1: fe2448daf3d915b119f9a46480c905ece06d01ce
+MD5sum: eca4e76ce5757910a38f5536522b6e05
+Description: Extension for colcon adding an environment variable to find
+ colcon-library-path
+ ===================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to set an environment variable to find shared libraries at runtime.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-meson
+Priority: optional
+Section: python
+Installed-Size: 36
+Maintainer: Christian Rauch <Rauch.Christian@gmx.de>
+Architecture: all
+Version: 0.6.1+upstream-1
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.10.0), python3-colcon-library-path, python3 (>= 3.8) | python3-importlib-metadata, meson (>= 0.60.0)
+Filename: pool/main/p/python3-colcon-meson/python3-colcon-meson_0.6.1+upstream-1_all.deb
+SHA512: bb1f437fa04954c77018c7aea6a912bd8f72d66c804333277a3c79b5d4226312bd29ba8212a50bc031a4b45533919bdc608983a28089401d3733b0f469a3fa55
+Size: 7172
+SHA256: 667ba0e44f979816e8a322f4995771df6f16723dd952edba26fc410ada30900b
+SHA1: 6f2922dfead66271749609ad72a0a5cf9f4dc3a0
+MD5sum: 50916f96b360ed04a603fd820189feb0
+Description: Extension for colcon to support Meson packages.
+ # colcon-meson
+ .
+ A colcon extension for building [Meson](https://mesonbuild.com) packages.
+ .
+ Install from the Python Package Index via:
+ ```sh
+ pip install colcon-meson
+ ```
+ .
+ ## Passing Meson arguments
+ .
+ Arguments can be passed to `meson setup` via `--meson-args`:
+ 1. set build options defined in `meson_options.txt`:
+     ```sh
+     colcon build --packages-select $PACKAGE --meson-args \
+         -D$ARG1=$PARAM1 \
+         -D$ARG2=$PARAM2
+     ```
+ 2. set the build type:
+     ```sh
+
+Package: python3-colcon-metadata
+Priority: optional
+Section: python
+Installed-Size: 63
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.3.1+upstream-1
+Depends: python3:any (>= 3.6~), python3-colcon-core, python3-yaml
+Filename: pool/main/p/python3-colcon-metadata/python3-colcon-metadata_0.3.1+upstream-1_all.deb
+SHA512: 3026374d847c845331d447a07204dccd7f834e67703775acd4571c063c76bd5476d0a1aab578ef6e5aef2d54bda725f90aa0c59b335ac6fabb247b0dc200224b
+Size: 9676
+SHA256: 0b2f04ed18abf9c98d1852a1d7777e999618ea175f78c812dbd0883ef1b0fb3f
+SHA1: 6efd3ceed965f599d452b65d5120cb7f7fdbc0ba
+MD5sum: bd2e5b70c287974af85b5d55aa87b0de
+Description: Extension for colcon to read package metadata from files.
+ colcon-metadata
+ ===============
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to fetch and manage package metadata from repositories.
+ .
+ For an example repository containing metadata see `colcon-metadata-repository <https://github.com/colcon/colcon-metadata-repository>`_.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-mixin
+Priority: optional
+Section: python
+Installed-Size: 71
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.3.2+upstream-1
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.12.0), python3-yaml
+Filename: pool/main/p/python3-colcon-mixin/python3-colcon-mixin_0.3.2+upstream-1_all.deb
+SHA512: a9f0589640f15c6e73e754a032b505a5b13254c9b8e8b978a57924cf60e8d666b7c8d315d6070399ff400b1606ecb149f7a086963f8d737c5bf4e1160a71906f
+Size: 12468
+SHA256: 7e5b3b0705cab1affdca59e05e980199b9d6e657528230c520f02b408a2b4297
+SHA1: ae4c0a0f8d68263590f9da3b6ffeca8cacd5d936
+MD5sum: 022c8d54716101949761304edbe47575
+Description: Extension for colcon to read CLI mixins from files.
+ colcon-mixin
+ ============
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to fetch and manage CLI mixins from repositories.
+ .
+ For an example repository containing mixins see `colcon-mixin-repository <https://github.com/colcon/colcon-mixin-repository>`_.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-notification
+Priority: optional
+Section: python
+Installed-Size: 98
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.3.3+upstream-1
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.21.3), python3-notify2
+Filename: pool/main/p/python3-colcon-notification/python3-colcon-notification_0.3.3+upstream-1_all.deb
+SHA512: a3c0561acf8d064fe8855a849ebc027584b89b86ae9945cd1d9e254fb11440c3deddf4118a307f514593704e4577cf1190ee8cf10e5415a6ee9fb7d4f34c7eeb
+Size: 11036
+SHA256: ecce53334d1ca1a91ee5d3d4e025b3addac63326f4c8320a6ec59bc98cb687d9
+SHA1: 24812c5bcd0b17f1d429517efdda13a7eb359105
+MD5sum: 2b1a373574bfd062706d5f5d29901eba
+Description: Extension for colcon to provide status notifications.
+ colcon-notification
+ ===================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to provide status notifications.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-output
+Priority: optional
+Section: python
+Installed-Size: 44
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.2.15+upstream-1
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.19.0)
+Filename: pool/main/p/python3-colcon-output/python3-colcon-output_0.2.15+upstream-1_all.deb
+SHA512: e7bb445e639fa7d40bb7aa13d0ba141f050c6df1f6ec336af512f014fbe543e5475321813c8448b7a501b4232630fe3c50830808845446060aac6aeb3113402f
+Size: 7020
+SHA256: d36c988acff17128ecfbce3fb1530e39b9460ab1d106296763295ea187895739
+SHA1: 69fc4d3df52b82f89a4e7681cde7e984e98022f7
+MD5sum: 900e427da5e807e949243034e45656e7
+Description: Extension for colcon to customize the output in various ways
+ colcon-output
+ =============
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to customize the output in various ways.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-override-check
+Priority: optional
+Section: python
+Installed-Size: 31
+Maintainer: Scott K Logan <logans@cottsay.net>
+Architecture: all
+Version: 0.0.1-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.7.1), python3-colcon-installed-package-information
+Filename: pool/main/p/python3-colcon-override-check/python3-colcon-override-check_0.0.1-100_all.deb
+SHA512: 33866392ef69fe19b2aa18eda16409024437cf4e8879178f93bb40bed7f71e9c18fc45ea6dc46cd65ca7ee221ac305768ecf7cf7b05c959250e93376719b3283
+Size: 5212
+SHA256: 386836833f81a90afac56786ebf86e73d5921264bc4128c6b8ff7be5126fa7a3
+SHA1: 86f58660de9fff7a34b6112caf0355685bf308ed
+MD5sum: 068b583ba8375b60ee150e79c5cb85eb
+Description: Extension for colcon to check for potential problems when ov
+ colcon-override-check
+ =====================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to check for potential problems when overriding installed packages.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-package-information
+Priority: optional
+Section: python
+Installed-Size: 54
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.4.1+upstream-1
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.5.2), python3-packaging
+Filename: pool/main/p/python3-colcon-package-information/python3-colcon-package-information_0.4.1+upstream-1_all.deb
+SHA512: ad78b397df5b9913011596aeb24099c6a08a57092d2a7b1c0964f6b52101b3ba189303d4160f0eb54ccbea95e06c859c24e45901f2efbe033fdc27907db0553b
+Size: 8716
+SHA256: 90881e9794e8b568d16a75247da8ff26c56895f1226c29149b85c9c61b81c17b
+SHA1: 02faa7373710bbca56611a7cc53b851349eaaa6f
+MD5sum: 720b480777b0e7e2135cbf8b2e0e39a4
+Description: Extension for colcon to output package information.
+ colcon-package-information
+ ==========================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to provide information about the packages.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-package-selection
+Priority: optional
+Section: python
+Installed-Size: 59
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.2.10-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.3.19)
+Filename: pool/main/p/python3-colcon-package-selection/python3-colcon-package-selection_0.2.10-100_all.deb
+SHA512: dcf470b8d7a8212f19581c028b57039c13ad6876aab58581d576cc4159e0958c7332ae001a966669ee754a7cddbc44f7c2e8be1cd8862cfe28b048541a795b7e
+Size: 7540
+SHA256: 16f55bc9fb28515dd62f7c7f94a30101af727a80982cd3533c8fe960791523a7
+SHA1: aa1666f8cc78e178da5eb1d9ed877293dc98c09e
+MD5sum: b3e01a59cb57a5be91ffc1a4ded1fdd5
+Description: Extension for colcon to select the packages to process.
+ colcon-package-selection
+ ========================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to select a subset of packages for processing.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-parallel-executor
+Priority: optional
+Section: python
+Installed-Size: 32
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.3.0-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.3.15)
+Filename: pool/main/p/python3-colcon-parallel-executor/python3-colcon-parallel-executor_0.3.0-100_all.deb
+SHA512: 87836e7abb429c62cf8f724f4462131d35ecd8ba7e47596f66d7bf16fa140c294b0701d71d30a001285e13d1a93e46e2167090b4b45faf3efe00c8c67e6c64e9
+Size: 5532
+SHA256: b30768928ce2870a753ce0eb63f6f651399c179bc8ef1f3fb3cc083a1e053a9a
+SHA1: 39eea2bab019cdd38b55de5738753c1851d4f7b3
+MD5sum: a06bb1f4666f0884b2a0c0afccf0a471
+Description: Extension for colcon to process packages in parallel.
+ colcon-parallel-executor
+ ========================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to process packages in parallel.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-pkg-config
+Priority: optional
+Section: python
+Installed-Size: 25
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.1.0-100
+Depends: python3:any (>= 3.6~), python3-colcon-core
+Filename: pool/main/p/python3-colcon-pkg-config/python3-colcon-pkg-config_0.1.0-100_all.deb
+SHA512: 9bc0d0d95df416b3e87b067d66f8ec49218c62123fc44c9e2429614115b0b4aa06fc64b8314584affcbfb142e0f875ac17273625afae626d683075e8be753d6d
+Size: 3204
+SHA256: e8e376bfae40aef23d356eae3441263a30a296054913802ca566017dabd447af
+SHA1: 0fd0acd58ad86fcf63241f3468dffb7728d7e450
+MD5sum: cafad22da3e2dd6668ead1c062e4d325
+Description: Extension for colcon adding an environment variable to find
+ colcon-pkg-config
+ ===================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to set an environment variable to find pkg-config files.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-powershell
+Priority: optional
+Section: python
+Installed-Size: 44
+Maintainer: Dirk Thomas, Jacob Perron <web@dirk-thomas.net, jacob@openrobotics.org>
+Architecture: all
+Version: 0.5.0+upstream-1
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.12.0)
+Filename: pool/main/p/python3-colcon-powershell/python3-colcon-powershell_0.5.0+upstream-1_all.deb
+SHA512: 9bb3d9963814a8155428dd351c588d60b75a0e1b1114ebb73738d55733cea3a6cda6936b89e93fe38ec4ea39ea96e3c8bb3bf57e20eb32d0e501d696a4e1b0b7
+Size: 7016
+SHA256: a653fec4f9c13e7aace6fae986d91e7733de26a50d55cd2fde8ea84f15b7c237
+SHA1: 2eed2470ce3462b5f0599081a740aaf10f4cc9a6
+MD5sum: bdaf6d74b60cf5af593e6983bf8f1033
+Description: Extension for colcon to provide PowerShell scripts.
+ colcon-powershell
+ =================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to provide `PowerShell <https://github.com/PowerShell/PowerShell>`_ scripts.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-python-setup-py
+Priority: optional
+Section: python
+Installed-Size: 38
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.2.9-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.6.1), python3-setuptools
+Filename: pool/main/p/python3-colcon-python-setup-py/python3-colcon-python-setup-py_0.2.9-100_all.deb
+SHA512: 5f797aff027d7ef8b9d21fd8abbe864ad0f468aac2787b45ffefc8d508d0ceb845e63a5b78debb73326f839872d718f817f5ec66ebc365c20bf042b2efbb1fd0
+Size: 6596
+SHA256: f81ee695cfa2c372fe88441680279616af879615fe1b73b8fdd798c5a47923d5
+SHA1: b72700078c3e80652a9cd5c357b4c09537aa2aea
+MD5sum: 1ad8db7a4a370d27a4e41e652ee8bdac
+Description: Extension for colcon to support Python packages with the met
+ colcon-python-setup-py
+ ======================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to identify packages with a ``setup.py`` file by introspecting the arguments to the ``setup()`` function call of  `setuptools <https://setuptools.readthedocs.io/en/latest/>`_.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-recursive-crawl
+Priority: optional
+Section: python
+Installed-Size: 27
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.2.3-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.7.0)
+Filename: pool/main/p/python3-colcon-recursive-crawl/python3-colcon-recursive-crawl_0.2.3-100_all.deb
+SHA512: d7897ab097711975b4c3fb851b24e959f0eb352e8c89fb61846ad3272e994efc0c80ac9210f55e98938aba2b0c10b18759fdf8821a825d88ada26257bd8edfb2
+Size: 3896
+SHA256: 4bc0666c0d4821d7fc213aaff4bebaed3eabcc8c8da5312ca10be592abf86934
+SHA1: 1c70c60bec06f75b0c594a9cda2c9ceddd065be2
+MD5sum: 32050b7151777156389a714db43c7705
+Description: Extension for colcon to recursively crawl for packages.
+ colcon-recursive-crawl
+ ======================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to recursively crawl for packages.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-rerun
+Priority: optional
+Section: python
+Installed-Size: 32
+Maintainer: Scott K Logan <logans@cottsay.net>
+Architecture: all
+Version: 0.1.1-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.13.0), python3-filelock, python3-yaml
+Filename: pool/main/p/python3-colcon-rerun/python3-colcon-rerun_0.1.1-100_all.deb
+SHA512: 855ff1b5301de27e104a6b9ef3347e64c03532e0fcf2657797ccf493bf61b55739dffc6b280212767f091310185ada376535c3795a12086195fe476885312690
+Size: 4948
+SHA256: 7b6956be25269e5bf61dbf35f3e997757a48a5bf1d5d17ee48571b54c934f9e5
+SHA1: 4d30977c81258c1c2d49cf197be935a012b5a9f6
+MD5sum: 18f8fe4253b1e114275eb4334597b308
+Description: Extension for colcon to quickly re-run a recently executed v
+ colcon-rerun
+ ============
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to quickly re-run a recently executed verb.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-ros
+Priority: optional
+Section: python
+Installed-Size: 86
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.5.0+upstream-1
+Depends: python3:any (>= 3.6~), python3-catkin-pkg-modules (>= 0.4.14) | python3-catkin-pkg (>= 0.4.14), python3-colcon-cmake (>= 0.2.6), python3-colcon-core (>= 0.7.0), python3-colcon-pkg-config, python3-colcon-python-setup-py (>= 0.2.4), python3-colcon-recursive-crawl
+Filename: pool/main/p/python3-colcon-ros/python3-colcon-ros_0.5.0+upstream-1_all.deb
+SHA512: ad1a9aa1d57c006d269b9c99028ab3c05306feddea4a4030b682bc15944be09c4796129d808fed07563af9153393867d4a19ac23957158b6eb6d9020925ea2df
+Size: 12588
+SHA256: a42cdf0b4d0d1997e29867fb41fabe77d87ced80bd1f8b951ade2b1dc0b4b0b7
+SHA1: 7d66c7f28ad5243e53829e7aed61a3c1617562a1
+MD5sum: 38d4a8b886251faf64e565207b0f5a3b
+Description: Extension for colcon to support ROS packages.
+ colcon-ros
+ ==========
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to support `ROS packages <http://www.ros.org>`_.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-ros-distro
+Priority: optional
+Section: python
+Installed-Size: 29
+Maintainer: unknown <unknown@unknown>
+Architecture: all
+Version: 0.1.0-100
+Depends: python3:any (>= 3.6~), python3-catkin-pkg-modules | python3-catkin-pkg, python3-colcon-core, python3-colcon-ros (>= 0.5.0), python3-rosdistro-modules (>= 1.0.0) | python3-rosdistro (>= 1.0.0)
+Filename: pool/main/p/python3-colcon-ros-distro/python3-colcon-ros-distro_0.1.0-100_all.deb
+SHA512: 65d036567f327373ecc33d860a2ade22fb85c83fac5eca8e051b3ac919d580c7426cec9427856c4c34aa5bc8ae95b6bced619ac4b1c8b35eedf9439fbc491796
+Size: 4936
+SHA256: c5825dd897f589310e0c37f16153cb71b5ff92f9ac332f07fafc149c1131ab71
+SHA1: 707175d1f7c240b9ae032b1b6400a8825c49517d
+MD5sum: a9ffdee091a521297a38200c84647b2e
+Description: Extension for colcon to discover packages in a ROS distribut
+ colcon-ros-distro
+ =================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to discover packages in a ROS distribution.
+ .
+ This package provides package discovery and augmentation extensions for enumerating packages in a `REP 153 <https://www.ros.org/reps/rep-0153.html>`_ ROS distribution file.
+ It currently supports only the 'release' stanza of the distribution file, meaning that packages with only a 'source' stanza will not be enumerated.
+ .
+ Unlike some other colcon extension packages, this package does not register any of the extensions it defines for use in colcon-core.
+ It therefore serves only as a library for other tools in the colcon ecosystem to use by registering these extensions at appropriate extension points.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-ros-domain-id-coordinator
+Priority: optional
+Section: python
+Installed-Size: 29
+Maintainer: None <None>
+Architecture: all
+Version: 0.2.4-100
+Depends: python3-colcon-core (>= 0.12.0), python3:any (>= 3.6~)
+Filename: pool/main/p/python3-colcon-ros-domain-id-coordinator/python3-colcon-ros-domain-id-coordinator_0.2.4-100_all.deb
+SHA512: 5c9371c29daebd5ebd018790e6e335140b26852a8499a139bd7210ef375971171722c79dfd765a7aa825d435ea668d920558e37dcc66cde54971fe366bd4d62c
+Size: 5014
+SHA256: e413aba99d9d6508ce1fecdf98b79dc663bd9b93017717d77b7e5b782f433cb4
+SHA1: 71149ce31a8a4f1ae2a4c9d211afabd1aa40e492
+MD5sum: d429b9fe720478663cec5751e00d577f
+Description: Extension for colcon to coordinate different DDS domain IDs
+ colcon-ros-domain-id-coordinator
+ ================================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to coordinate different DDS `domain IDs <https://docs.ros.org/en/rolling/Concepts/Intermediate/About-Domain-ID.html>`_ for concurrently running tasks.
+ .
+ The current implementation of this package cycles through all of the non-default ROS 2 domain IDs that should be available on a platform given that it has no special network configurations.
+ It does not track which task uses the domain IDs and therefore does not eliminate the possibility of a collision, but drastically reduces the likelihood that two tasks end up using the same domain ID.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-spawn-shell
+Priority: optional
+Section: python
+Installed-Size: 31
+Maintainer: Shane Loretz <shane.loretz@gmail.com>
+Architecture: all
+Version: 0.3.0-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.12.0), python3-colcon-bash (>= 0.3.0)
+Filename: pool/main/p/python3-colcon-spawn-shell/python3-colcon-spawn-shell_0.3.0-100_all.deb
+SHA512: 983847e2b2d83dabbf505c3ede8ffdfaecd37c451bf34f445e9c38b16e563d93cf2145430880f2bbc965344728908fbb353996b31fbaea3699ab49974fe60799
+Size: 5660
+SHA256: 8cae1d98002a79e16a6691321b6c5886f3af34ba60835905ff2a30dc33e5ce43
+SHA1: 7904cb2f1c20a45e9040409166a2d90b5e933853
+MD5sum: 8b7fb74a660207f6f21e497090c2e55b
+Description: Source colcon workspaces in a new shell.
+ ==================
+ Colcon Spawn Shell
+ ==================
+ .
+ Introduction
+ ------------
+ .
+ This is a `colcon <https://colcon.readthedocs.io>`_ plugin to chain workspaces in new shells.
+ It allows quickly un-chaining workspaces by exiting the spawned shell.
+ .
+ The shell's prompt is edited to show the workspace order.
+ The only supported shell is **bash**.
+ .
+ .. image:: https://raw.githubusercontent.com/colcon/colcon-spawn-shell/8de6d0a687619bfd8342647b6d216695bb76dfaf/doc/colcon_spawn_shell_example.gif
+ .
+ Quick Start
+ -----------
+ .
+ **Optional:** Create and source a virtual environment.
+Homepage: http://github.com/colcon/colcon-spawn-shell
+
+Package: python3-colcon-test-result
+Priority: optional
+Section: python
+Installed-Size: 43
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.3.8-100
+Depends: python3:any (>= 3.6~), python3-colcon-core
+Filename: pool/main/p/python3-colcon-test-result/python3-colcon-test-result_0.3.8-100_all.deb
+SHA512: 47b011e04c0dfa465a52703619966a43a5e75e7b197dcb1c5c06b325de3dd33c793599be2d965015f057202abd8914b21df1558f0e7f9d38acbf03ecfb526232
+Size: 7172
+SHA256: 01c0dea2ce5b038585bf75a2b3f840dd2286cf636126a7ae0aee5fc8eac66910
+SHA1: d2c0cadd282a6f37bea122808f8432981c5d52cf
+MD5sum: 1227073afbbe5fdc009eb182d8ba4c22
+Description: Extension for colcon to provide information about the test r
+ colcon-test-result
+ ==================
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to provide information about the test results.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-colcon-zsh
+Priority: optional
+Section: python
+Installed-Size: 36
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.5.0-100
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.12.0)
+Filename: pool/main/p/python3-colcon-zsh/python3-colcon-zsh_0.5.0-100_all.deb
+SHA512: 3f69e8e72ce23ea1e5ab1663aa15eb96c4ad1bc027a5f84c32d6a5c561f889a9b2718a7aa1d4d5a644929fe8c149b72f93e34fa59344a6c1bf6abddb456b4e90
+Size: 5560
+SHA256: a62a1f4b3dfaa57db070d0eecd7b16bfc336eb412fedfba90fd4edc2c4e2635a
+SHA1: 4e35982a2bef00de88af0e6749815964ffb85625
+MD5sum: 9f325b2f7e6d29c099cbcc8c99a754e2
+Description: Extension for colcon to provide Z shell scripts.
+ colcon-zsh
+ ==========
+ .
+ An extension for `colcon-core <https://github.com/colcon/colcon-core>`_ to provide `Z shell <http://www.zsh.org>`_ scripts.
+Homepage: https://colcon.readthedocs.io
+
+Package: python3-gz-math6
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-math6
+Version: 6.16.0-1~jammy
+Depends: python3-ignition-math6
+Filename: pool/main/i/ignition-math6/python3-gz-math6_6.16.0-1~jammy_all.deb
+SHA512: 1ce45157dfc6061262933cdc178d7bab5cd30507e5662488d3ab4d9a2f92b20a676eb745cb7e59fea667bbc1824508bcd9696ce43e1d784b411c98ad8d849d2b
+Size: 2776
+SHA256: 92840a145884aa3757db46bcb80e5a1372fcac3530147649d0d9286f3e744cf8
+SHA1: 15da0a7619da229ca6f48f59e9173aa2efd91ad8
+MD5sum: 6c6dbb8385990863eb803cce7f555ab2
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-math
+
+Package: python3-gz-sim6
+Priority: optional
+Section: oldlibs
+Installed-Size: 26
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-gazebo6
+Version: 6.18.0-1~jammy
+Depends: python3-ignition-gazebo6 (= 6.18.0-1~jammy)
+Filename: pool/main/i/ignition-gazebo6/python3-gz-sim6_6.18.0-1~jammy_all.deb
+SHA512: 7ab9fc6b982829a8249aabac4229d208f7141d534ed85f07fbb090ec4573f12d0ef44ffe6a91bf11475f7c165da095480d098c68064f3bf73cf01a645274eec5
+Size: 7336
+SHA256: 7bf9ed668b5fe3c95dcf191746979e39926b569382b66a028f70825c6cde7c7b
+SHA1: b37446395744d11b9ed8ff86fb5a044e57236648
+MD5sum: f40cfd44fa3f41a982d30b5854771ad4
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: http://gazebosim.org/
+
+Package: python3-osrf-pycommon
+Priority: optional
+Section: python
+Installed-Size: 121
+Maintainer: William Woodall <william@osrfoundation.org>
+Architecture: all
+Version: 2.0.2-1
+Depends: python3:any (>= 3.8~), python3-setuptools, python3-importlib-metadata
+Conflicts: python-osrf-pycommon
+Filename: pool/main/p/python3-osrf-pycommon/python3-osrf-pycommon_2.0.2-1_all.deb
+SHA512: c2aec229c62f2b491908bb84b00fbcfeb33d3918826d1f527f9b258879d5aa465f2623bbb6dabd9fa46d02bfbff97e097de70358510932919c6d2e604d7835fc
+Size: 23292
+SHA256: 4be12211afbc60b27796b3598014002e52e820ffa79af0c71bbd63ac6012de23
+SHA1: 244e499cf67d0073ee3ee01ae0ecdfd22b52391c
+MD5sum: 5914f20e07e090db895ad7a5438562b9
+Description: Commonly needed Python modules, used by Python software deve
+Homepage: http://osrf-pycommon.readthedocs.org/
+
+Package: python3-pallet-patcher
+Priority: optional
+Section: python
+Installed-Size: 50
+Maintainer: unknown <unknown@unknown>
+Architecture: all
+Version: 0.3.0+upstream-1
+Depends: python3:any (>= 3.6~), python3-packaging, python3 (>= 3.11) | python3-tomli (>= 1) | python3-toml
+Filename: pool/main/p/python3-pallet-patcher/python3-pallet-patcher_0.3.0+upstream-1_all.deb
+SHA512: 133267e2e4c7b03347ae61959e3dea7cc8cf576063c5cc51e6094c261512b3b3dda7934a1e373e8555755ba9aa38e8fdfd6139df5b9d8808c5a7fb5e9d23b119
+Size: 10592
+SHA256: 0c9e2fecd3afa98193c5f72942e86d27c6556d5f1a0e8387ffd58c31fe7dc14d
+SHA1: 840a5e98ba4e595ce74e1b53d6c1df08a2f632bd
+MD5sum: 4784a9221495684f01154764d814e2d6
+Description: Tools for working with curated collections of Cargo packages
+ pallet-patcher
+ ==============
+ .
+ |build| |coverage| |pypi|
+ .
+ *Tools for working with curated collections of Cargo packages*
+ .
+ ``pallet-patcher`` is a command-line tool designed to compose a collection of locally available Cargo packages that satisfy the dependencies of a given Cargo manifest. It resolves dependencies from provided local search paths, identifying compatible crate versions, and outputs patch arguments or configuration that can be supplied directly to Cargo. This is particularly useful for building Cargo projects in offline environments or working with specific layers of dependencies.
+ .
+ Motivation
+ ----------
+ .
+ Cargo is designed to be highly reliable by ensuring that dependencies are either pulled from a central registry (like crates.io) or explicitly defined by their location (e.g., ``path = "../my-crate"``). While this approach provides great predictability, there are specialized use cases where developers may need more flexibility—specifically, when resolving dependencies from dynamically provided local directories without modifying the original source code.
+ .
+ Other build systems and environments often provide mechanisms to search for dependencies across multiple locations:
+ .
+ - **CMake** utilizes ``CMAKE_PREFIX_PATH`` for package discovery.
+ - **pkg-config** leverages ``PKG_CONFIG_PATH`` to locate libraries.
+ - **Python** uses ``PYTHONPATH`` to find modules.
+
+Package: python3-rocker
+Priority: optional
+Section: python
+Installed-Size: 122
+Maintainer: Tully Foote <tullyfoote@intrinsic.ai>
+Architecture: all
+Version: 0.3.0-100
+Depends: python3-docker, python3-empy, python3-packaging, python3-pexpect, python3-urllib3, python3:any (>= 3.2~)
+Conflicts: python-rocker
+Filename: pool/main/p/python3-rocker/python3-rocker_0.3.0-100_all.deb
+SHA512: c321f3becab45b3840197dd9a85d4d252227c5b6135848b8d83055d74d1f0ef200293d144dbe2914d462abca11188bd986af138c3e9aad0955db3805e54db678
+Size: 22184
+SHA256: cb6ec21992eb63199924ba16e7e49556793bd1ae8507fac90c6f615f28f33180
+SHA1: 6d52d8bfe02ccff9252095d03606c01f579dd909
+MD5sum: f76ffe854ed7047c7c25bba03bf8f2c1
+Description: A tool to run docker containers with customized extras
+ A tool to run docker containers with customized extra added like nvidia gui support overlayed.
+Homepage: https://github.com/osrf/rocker
+
+Package: python3-ros-buildfarm
+Priority: optional
+Section: python
+Installed-Size: 112
+Maintainer: Dirk Thomas <dthomas@osrfoundation.org>
+Architecture: all
+Version: 4.1.0-100
+Depends: python3:any (>= 3.6~), python3-catkin-pkg-modules (>= 0.2.6), python3-ros-buildfarm-modules (>= 4.1.0), python3-rosdistro-modules (>= 1.0.0), python3-yaml
+Conflicts: python-ros-buildfarm
+Filename: pool/main/p/python3-ros-buildfarm/python3-ros-buildfarm_4.1.0-100_all.deb
+SHA512: c6ec88b2e775d44fa1866e7077d5712dde6a09832f33a30353ece76ce913e25c7f0e867827f8e325179eb7626817d37b503a52078fe45b8e73d5a4e2f59007f2
+Size: 8404
+SHA256: 8d41621538c0cb4df511af206fc882175eb3babdc68e363d97dc4164217b2937
+SHA1: 664675ec2c76b0ec3759ae95ab7d821d1e5d2271
+MD5sum: ab89351d0c603346f074c814a6ca5898
+Description: Build farm used to build the ROS ecosystem's packages.
+ # ROS build farm based on Docker
+ .
+ This repository contains the scripts and templates to generate Jenkins jobs or
+ alternatively shell scripts to run jobs locally.
+ Please look in the [doc](doc/index.rst) folder for more information about how
+ to invoke the job generation and an explanation of the different job types.
+ .
+ The ROS build farm is using [Docker](http://www.docker.com) for each step in
+ the process.
+ It is based on the ROS distro specification
+ [REP 143](http://www.ros.org/reps/rep-0143.html) and uses a separate repository
+ to configure the jobs being generated (e.g.
+ [ros-infrastructure/ros_buildfarm_config](https://github.com/ros-infrastructure/ros_buildfarm_config)).
+ .
+ If you are going to use any of the provided infrastructure please consider
+ watching the [buildfarm Discourse category](https://discourse.ros.org/c/buildfarm)
+ in order to receive notifications e.g. about any upcoming changes.
+ .
+ For quick reference to run scripts:
+Homepage: https://github.com/ros-infrastructure/ros_buildfarm
+
+Package: python3-ros-buildfarm-modules
+Priority: optional
+Section: python
+Installed-Size: 1312
+Maintainer: Dirk Thomas <dthomas@osrfoundation.org>
+Architecture: all
+Version: 4.1.0-1
+Replaces: python3-ros-buildfarm (<< 1.3.0)
+Depends: python3:any (>= 3.6~), python3-catkin-pkg-modules (>= 0.2.6), python3-empy, python3-jenkinsapi, python3-rosdistro-modules (>= 1.0.0), python3-vcstool (>= 0.1.37), python3-yaml
+Conflicts: python3-ros-buildfarm (<< 1.3.0)
+Filename: pool/main/p/python3-ros-buildfarm-modules/python3-ros-buildfarm-modules_4.1.0-1_all.deb
+SHA512: 552e5cc4bd4c8148f41e3b9f7910c766625b28ae54a50709fe0b84fbafef5e1786ed2ce481a841456a6462850053ea840ae097ca6af937cb96eb5640ea7ec407
+Size: 164104
+SHA256: ae11d6c5379a4e70e7d2c2bb444a734c5aba4e27af8ce1accf8759b9d0e6896a
+SHA1: 6b66de6f97436f11ce67bcbb5389362c00b9d2cf
+MD5sum: 3c61fd18f485d7a3020e935e32716f4c
+Description: Build farm used to build the ROS ecosystem's packages.
+ # ROS build farm based on Docker
+ .
+ This repository contains the scripts and templates to generate Jenkins jobs or
+ alternatively shell scripts to run jobs locally.
+ Please look in the [doc](doc/index.rst) folder for more information about how
+ to invoke the job generation and an explanation of the different job types.
+ .
+ The ROS build farm is using [Docker](http://www.docker.com) for each step in
+ the process.
+ It is based on the ROS distro specification
+ [REP 143](http://www.ros.org/reps/rep-0143.html) and uses a separate repository
+ to configure the jobs being generated (e.g.
+ [ros-infrastructure/ros_buildfarm_config](https://github.com/ros-infrastructure/ros_buildfarm_config)).
+ .
+ If you are going to use any of the provided infrastructure please consider
+ watching the [buildfarm Discourse category](https://discourse.ros.org/c/buildfarm)
+ in order to receive notifications e.g. about any upcoming changes.
+ .
+ For quick reference to run scripts:
+Homepage: https://github.com/ros-infrastructure/ros_buildfarm
+
+Package: python3-rosdep
+Priority: optional
+Section: python
+Installed-Size: 21
+Maintainer: Tully Foote, Ken Conley <tfoote@osrfoundation.org>
+Architecture: all
+Version: 0.27.0-1
+Depends: python3:any (>= 3.6~), python3-rosdep-modules (>= 0.27.0)
+Conflicts: python-rosdep, python-rosdep2, python3-rosdep2
+Filename: pool/main/p/python3-rosdep/python3-rosdep_0.27.0-1_all.deb
+SHA512: 89683128374fc5f5f739ac34cee2833bbdad641b57eac54a7eb561d27347451abfe8aa4c453defc62e40cca9435c99d2f818b1257abe005d1ab8a04c7ec24d5b
+Size: 3560
+SHA256: 4467c6849b18ecd81592515046d22b137ed94f07944e493d70f5d492ba34e0ed
+SHA1: 598da5dd838d2e455329d0099ae13bac90929261
+MD5sum: 5ad1f8ee4fdf653961633e514398a57b
+Description: rosdep package manager abstraction tool for ROS
+ Command-line tool for installing system dependencies on a variety of platforms.
+Homepage: http://wiki.ros.org/rosdep
+
+Package: python3-rosdep-modules
+Priority: optional
+Section: python
+Installed-Size: 340
+Maintainer: Tully Foote, Ken Conley <tfoote@osrfoundation.org>
+Architecture: all
+Version: 0.27.0-1
+Replaces: python3-rosdep (<< 0.18.0)
+Depends: python3:any (>= 3.6~), ca-certificates, python3-rospkg-modules (>= 1.6.1), python3-yaml, python3-catkin-pkg-modules (>= 0.4.0), python3-rosdistro-modules (>= 0.7.5), python3 (>= 3.8) | python3-importlib-metadata, sudo
+Conflicts: python3-rosdep (<< 0.18.0), python3-rosdep2
+Filename: pool/main/p/python3-rosdep-modules/python3-rosdep-modules_0.27.0-1_all.deb
+SHA512: b16c81f46afb2be464913b6be0cc9f7fd12c90cda3eedc7e300648e6fa05c4614b07fe2784e83c435ea53f8a4d2ec54ab2ddb75d6854c2fa3a647d3f2a9d4e66
+Size: 54996
+SHA256: d56fd84c7912fe2105620a1a8e401a143afb0c3db8cb9be1dac0764f853ad1bf
+SHA1: 143de2d5c6cd774eda8aa50f29acf01d621f72c0
+MD5sum: b484d7910f706c94c8ae96c94cc375e9
+Description: rosdep package manager abstraction tool for ROS
+ Command-line tool for installing system dependencies on a variety of platforms.
+Homepage: http://wiki.ros.org/rosdep
+
+Package: python3-rosdistro
+Priority: optional
+Section: python
+Installed-Size: 24
+Maintainer: Wim Meeussen, Dirk Thomas <wim@hidof.com, dthomas@osrfoundation.org>
+Architecture: all
+Version: 1.1.0-100
+Depends: python3:any (>= 3.6~), ca-certificates, python3-packaging (>= 16.8.0), python3-rosdistro-modules (>= 1.1.0), python3-setuptools, python3-yaml
+Conflicts: python-rosdistro
+Filename: pool/main/p/python3-rosdistro/python3-rosdistro_1.1.0-100_all.deb
+SHA512: 8d1474d878cde4df7172c77a47be2f2af22df41f7bd3fe242c56b71b12b3a4c6173be53f3988ccc21d977a562b9cac2785b0ab952b52191a860afbfb8e536adc
+Size: 3752
+SHA256: 74e1342a11c87921757176f3b731c5a0e38c069ca9851cbe437303f726cd394c
+SHA1: e79e97ebf8ffe521f583c80c10a0015e0909b255
+MD5sum: 2f8bc6f260b021c9abbcda7e93f4e87c
+Description: A tool to work with rosdistro files
+ A tool to work with rosdistro files
+Homepage: http://wiki.ros.org/rosdistro
+
+Package: python3-rosdistro-modules
+Priority: optional
+Section: python
+Installed-Size: 302
+Maintainer: Wim Meeussen, Dirk Thomas <wim@hidof.com, dthomas@osrfoundation.org>
+Architecture: all
+Version: 1.1.0-1
+Replaces: python3-rosdistro (<< 0.6.0)
+Depends: python3:any (>= 3.6~), ca-certificates, python3-catkin-pkg-modules, python3-packaging (>= 16.8.0), python3-rospkg-modules, python3-setuptools, python3-yaml
+Conflicts: python3-rosdistro (<< 0.6.0)
+Filename: pool/main/p/python3-rosdistro-modules/python3-rosdistro-modules_1.1.0-1_all.deb
+SHA512: 2a664f90fe55ad151907d295b6b96b085515e5918fb548f8443958eb748af12ff07f34efa079ed3f41bba18f801627a95c409f02edf459279ae432126f186f90
+Size: 37856
+SHA256: 0922467159e4c3a2d27659ea1af006e39e2eb30f288e39928db79438a848d78f
+SHA1: 7c9e9319fbc5540cc1542979d1820c4c3bda135b
+MD5sum: 9f040226d12042f56b632446ed942f9d
+Description: A tool to work with rosdistro files
+ A tool to work with rosdistro files
+Homepage: http://wiki.ros.org/rosdistro
+
+Package: python3-rosdistro-reviewer
+Priority: optional
+Section: python
+Installed-Size: 119
+Maintainer: unknown <unknown@unknown>
+Architecture: all
+Version: 0.2.0-1
+Depends: python3:any (>= 3.6~), python3-colcon-core (>= 0.18.0), python3-git, python3-rosdep-modules | python3-rosdep2, python3-unidiff, python3-yaml, yamllint
+Recommends: python3-github (>= 2.1.0)
+Filename: pool/main/p/python3-rosdistro-reviewer/python3-rosdistro-reviewer_0.2.0-1_all.deb
+SHA512: c0bee445aaf7a657e069cb9b3615bf5d45d2f5a647c2733649be991d64fb969a8dc25e2f9e13596968f104ec0ab11e69b3c1cde5ceb1d37b5915377264b33df3
+Size: 22136
+SHA256: 7748570d4a55bbd9522109f6dda880a835b4e6927031dcd4c20699f6a82f0e88
+SHA1: 4af2b9ddaa3fe773b2ed3029148c10a5d77ab6b6
+MD5sum: 857ad5927561566baf4bf88c4dfb8b29
+Description: Automation for analyzing changes to the rosdep database and
+ rosdistro-reviewer
+ ==================
+ .
+ |build| |coverage| |pypi|
+ .
+ *Automation for analyzing changes to the rosdep database and rosdistro index*
+ .
+ The rosdistro index and rosdep database hold a significant amount of semi-manually curated information about various types of packages and how they are associated. To facilitate maintenance of this data and discourage modifications which might introduce unexpected behavior for users, robust automation is needed to validate proposed changes.
+ .
+ This tool analyzes a git repository containing changes to the rosdistro index and/or rosdep database and provides specific and actionable feedback. It is also capable of posting that feedback directly to a content forge like GitHub as a pull request review.
+ .
+ Invoking rosdistro-reviewer locally
+ -----------------------------------
+ .
+ Nearly all of the validation that rosdistro-review does can be performed locally. To run the analysis, just run ``rosdistro-reviewer`` from anywhere in the git repository you'd like to check. By default, the tool will only analyze uncommitted changes against the most recent commit. If you've already committed your changes and you'd still like to check them, you can choose a different target ref with the ``--target-ref`` option. For example:
+ .
+ .. code-block:: console
+ .
+    $ rosdistro-reviewer --target-ref origin/master
+Homepage: https://ros-infrastructure.github.io/rosdistro-reviewer/
+
+Package: python3-rosdoc2
+Priority: optional
+Section: python
+Installed-Size: 143
+Maintainer: William Woodall <william@openrobotics.org>
+Architecture: all
+Version: 0.2.1-1
+Depends: python3-breathe, python3-catkin-pkg, python3-jinja2, python3-pkg-resources, python3-sphinx, python3-sphinx-rtd-theme, python3-yaml, python3:any (>= 3.6~), python3-catkin-pkg-modules, python3-exhale, python3-myst-parser, python3-osrf-pycommon, python3-setuptools, doxygen, graphviz
+Filename: pool/main/p/python3-rosdoc2/python3-rosdoc2_0.2.1-1_all.deb
+SHA512: fc5cfd7e6912891c7f581565465039e885d3fcbc934806f43126edc4e0f54827bd99e2c47bbc044d36298720a5f86a250a39c860e20bfb68cdb8ce0e0bf621e5
+Size: 26444
+SHA256: 6913abdf95606de728d15da6508f31d879ec718ec300cce8e23e519d28ee2ec0
+SHA1: b2fbc6d240587b00c5f9b42fea6655fcafa26e49
+MD5sum: 307da53c3156eda7f65602ac168aa28b
+Description: Command line tool to build documentation for ROS packages.
+ # rosdoc2
+ .
+ Command-line tool for generating documentation for ROS 2 packages.
+ .
+ ## Quick-start
+ .
+ This tool can be viewed from two perspectives: first from the perspective of a user wanting to building documentation for any given ROS 2 package in order to view it, and second from the perspective of package maintainers who need to write their documentation and configure how this tool works on their package.
+ .
+ ### Build documentation for a ROS 2 package
+ .
+ To generate the documentation for almost any ROS 2 package, run this command replacing the arguments with appropriate directories:
+ .
+ ```
+ rosdoc2 build \
+   --package-path ./src/path/to/my_package_name
+ ```
+ .
+ > [!NOTE]
+ > Please see [Known Issues](#known-issues) if failed.
+Homepage: https://github.com/ros-infrastructure/rosdoc2
+
+Package: python3-rosinstall-generator
+Priority: optional
+Section: python
+Installed-Size: 75
+Maintainer: Dirk Thomas <dthomas@osrfoundation.org>
+Architecture: all
+Version: 0.1.23-1
+Depends: python3:any (>= 3.6~), python3-catkin-pkg-modules (>= 0.1.28), python3-rosdistro-modules (>= 0.7.3), python3-rospkg-modules, python3-yaml
+Conflicts: python-rosinstall-generator
+Filename: pool/main/p/python3-rosinstall-generator/python3-rosinstall-generator_0.1.23-1_all.deb
+SHA512: d035b9d87091fd2dccbe14567e8034aec9c39ce1c58446afe981b7b784ba6f0e855baec87240aacb7c01c5f5e52d3385ec9bac9b777a8348b06c1dbbe96d138b
+Size: 11804
+SHA256: e0f702985eb3dfd6880c384ceb8d20b73690f3a8ccd1025198be92e816b7624c
+SHA1: 1f7ae24701f1985251fa3097120ede00f5b51c56
+MD5sum: b8f01a493feb485a3d57d42a6557b191
+Description: A tool for generating rosinstall files
+ A tool for generating rosinstall files
+Homepage: http://wiki.ros.org/rosinstall_generator
+
+Package: python3-rospkg
+Priority: optional
+Section: python
+Installed-Size: 18
+Maintainer: Ken Conley <kwc@willowgarage.com>
+Architecture: all
+Version: 1.6.3-100
+Depends: python3:any (>= 3.6~), python3-rospkg-modules (>= 1.6.3)
+Conflicts: python-rospkg
+Filename: pool/main/p/python3-rospkg/python3-rospkg_1.6.3-100_all.deb
+SHA512: cd3e91644aafbfa160ecb7e0382dc205a08f73a27b87cd2ff7ca77f4fec6f7476317c4533c732a2597e708dfe6e9e4519f979463c4a882bec1ae172af889d043
+Size: 2528
+SHA256: 5d8d4ae1fc915b081ce78c58c821ee4fe834e668610e0ada1213d13ca924aeb7
+SHA1: fc58d1effa8471a5e92f0e24f8b9948f8eb01a99
+MD5sum: d2dfd73f378c592105aa1d38e4fd28ba
+Description: ROS package library
+         Library for retrieving information about ROS packages and stacks.
+Homepage: http://wiki.ros.org/rospkg
+
+Package: python3-rospkg-modules
+Priority: optional
+Section: python
+Installed-Size: 134
+Maintainer: Ken Conley <kwc@willowgarage.com>
+Architecture: all
+Version: 1.6.3-1
+Replaces: python3-rospkg (<< 1.1.0)
+Depends: python3:any (>= 3.6~), python3-catkin-pkg-modules, python3-distro (>= 1.4.0) | python3 (<< 3.8), python3-yaml, lsb-release
+Conflicts: python3-rospkg (<< 1.1.0)
+Filename: pool/main/p/python3-rospkg-modules/python3-rospkg-modules_1.6.3-1_all.deb
+SHA512: 43ad6cabae791466dfebc6723b8d7d028bfce837b7ea2fc87e016798d4db5100b5a761c48bf6eaca8d04859dfb72164e37a553b58309acdb903a70bab347207e
+Size: 24568
+SHA256: 89e4b894d6a65ed93224a9694f16bfce654e2d7e7cf629fe886ae7a9f247707f
+SHA1: b3d7d5a8895561f0ab03045e1ac95c54e926e22c
+MD5sum: 4f83dd4105a4e923224b252308af0307
+Description: ROS package library
+         Library for retrieving information about ROS packages and stacks.
+Homepage: http://wiki.ros.org/rospkg
+
+Package: python3-vcs2l
+Priority: optional
+Section: python
+Installed-Size: 197
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 1.1.7-1
+Replaces: python3-vcstool (= 1.1.7-1), vcstool (= 1.1.7-1)
+Provides: python3-vcstool (= 1.1.7-1), vcstool (= 1.1.7-1)
+Depends: python3:any (>= 3.8~), python3-yaml
+Conflicts: python-vcstool (<< 1.1.7-1), python3-vcstool (<< 1.1.7-1), vcstool (<< 1.1.7-1)
+Filename: pool/main/p/python3-vcs2l/python3-vcs2l_1.1.7-1_all.deb
+SHA512: 7f980ee69927ad196781f5925ac3017d202fd0b591954eebaf3ae4f1a15359796bedd3bbe3667c94bbfc229934f99aebe02060da15bec9b73682a1d0fb30323f
+Size: 29260
+SHA256: ab483733078ba33f9c066bb57a6421846ec78973df6b0c3cf3473740d79551b4
+SHA1: ff569ec2403453938a37d31f986bbffc22e54147
+MD5sum: ba5034456d0781b9108389e698c92e8c
+Description: vcs2l provides a command line tool to invoke vcs commands on
+ # What is vcs2l?
+ .
+ Vcs2l is a fork of Dirk Thomas's [`vcstool`](https://github.com/dirk-thomas/vcstool/) which is a version control system (VCS) tool, designed to make working with multiple repositories easier.
+ .
+ This fork is created to continue the development of `vcstool`, as it is no longer actively maintained.
+ .
+ The commands provided by vcs2l have the same naming structure as the original fork, so it can be used as a drop-in replacement. Therefore, the repository is renamed to `vcs2l` while maintaining the command names to `vcstool` to ensure compatibility with existing scripts and workflows.
+ .
+ For more information on how to use vcs2l, please refer to the [**documentation**](https://ros-infrastructure.github.io/vcs2l/index.html).
+ .
+ ### Note:
+ This tool should not be confused with [vcstools](https://github.com/vcstools/vcstools/) (with a trailing `s`) which provides a Python API for interacting with different version control systems.
+ .
+ The biggest differences between the two are:
+ - `vcstool` doesn't use any state beside the repository working copies available in the filesystem.
+ - The file format of `vcstool export` uses the relative paths of the repositories as keys in YAML which avoids collisions by design.
+ - `vcstool` has significantly fewer lines of code than `vcstools` including the command line tools built on top.
+ .
+ ## Python 3.6+ support
+Homepage: https://github.com/ros-infrastructure/vcs2l
+
+Package: python3-vcstool
+Priority: optional
+Section: python
+Installed-Size: 172
+Maintainer: Dirk Thomas <web@dirk-thomas.net>
+Architecture: all
+Version: 0.3.0-1
+Depends: python3-pkg-resources, python3-yaml, python3:any (>= 3.5~), python3-setuptools
+Conflicts: python-vcstool
+Filename: pool/main/p/python3-vcstool/python3-vcstool_0.3.0-1_all.deb
+SHA512: 5a5d569627da8041087de913304c9f5962c91c3c1894a9930d38bfa44985d44c85ff85701748b46c38663d7e0f8d3f8c6f14d406b1179397fa183a1c082a2209
+Size: 23112
+SHA256: 20a0f8090bbd5453ba8e14161e2ccdca18cffdf2e56dd50a7d425863b3e6e5cb
+SHA1: 9694641a637bbb85de9328a22f71677b4bf08c72
+MD5sum: cf792e719ce489a3b4415adf074ce6fc
+Description: vcstool provides a command line tool to invoke vcs commands
+ vcstool enables batch commands on multiple different vcs repositories. Currently it supports git, hg, svn and bzr.
+Homepage: https://github.com/dirk-thomas/vcstool
+
+Package: python3-vcstools
+Priority: optional
+Section: python
+Installed-Size: 168
+Maintainer: Tully Foote, Thibault Kruse, Ken Conley <tfoote@osrfoundation.org>
+Architecture: all
+Version: 0.1.42-1
+Depends: python3-dateutil, python3-yaml, python3:any (>= 3.2~), subversion, mercurial, git-core, bzr
+Filename: pool/main/p/python3-vcstools/python3-vcstools_0.1.42-1_all.deb
+SHA512: 2bec2a285d0900ab0506e69afa8a8953350c890a5d32c5fcd3f014464db565a836de250452a04b051964d40aff965a4f96ce4b6b509642fc0bb970ab69822be9
+Size: 30132
+SHA256: ae6a65d40a3e5d47c8d4a5a36e557e27e7655e021dc570c04606f93b31aaf942
+SHA1: f0836f529ff9fbb1fff3911b7cb1c7d5658ca3a0
+MD5sum: f09ebbf24a3349a614b6bd715e85b409
+Description: VCS/SCM source control library for svn, git, hg, and bzr
+ vcstools
+ ========
+ .
+ .. image:: https://travis-ci.org/vcstools/vcstools.svg?branch=master
+     :target: https://travis-ci.org/vcstools/vcstools
+ .
+ .. image:: https://coveralls.io/repos/github/vcstools/vcstools/badge.svg?branch=master
+     :target: https://coveralls.io/github/vcstools/vcstools?branch=master
+ .
+ .. image:: https://img.shields.io/pypi/v/vcstools.svg
+     :target: https://pypi.python.org/pypi/vcstools
+ .
+ .. image:: https://img.shields.io/pypi/pyversions/vcstools.svg
+     :target: https://pypi.python.org/pypi/vcstools
+ .
+ .. image:: https://img.shields.io/pypi/status/vcstools.svg
+     :target: https://pypi.python.org/pypi/vcstools
+ .
+ .. image:: https://img.shields.io/pypi/l/vcstools.svg
+     :target: https://pypi.python.org/pypi/vcstools
+
+Package: ros-build-essential
+Priority: optional
+Section: misc
+Installed-Size: 10
+Maintainer: Steven! Ragnarök <steven@openrobotics.org>
+Architecture: all
+Version: 1.0.3
+Depends: build-essential, cmake, git, python3, python3-setuptools
+Filename: pool/main/r/ros-build-essential/ros-build-essential_1.0.3_all.deb
+SHA512: e6faade2ae8f7d9ac3cd147b94af9ca4916f0dc9c707ed61b98bfffd82854f3db7f0ab595faff8642197b88d7dcaa88b0c3a96cd63248184ba53538bb0976d02
+Size: 2260
+SHA256: 70f363c1b8f22f6d93c7b06b47ffec0cd1cd54bc10db29b3718b1ce505a1cb49
+SHA1: 4d9d3050a9e307f126e580e75575f0803eb418fc
+MD5sum: d85f696d0d9619b40c1105a3507edc73
+Description: Packages expected when building any ROS package
+ Variant which includes packages that are expected to be present when building
+ any ROS packages.
+Homepage: https://github.com/ros-infrastructure/infra-variants
+Multi-Arch: foreign
+
+Package: ros-dev-tools
+Priority: optional
+Section: misc
+Installed-Size: 9
+Maintainer: Steven! Ragnarök <steven@openrobotics.org>
+Architecture: all
+Version: 1.0.3
+Depends: ros-build-essential, python3-bloom, python3-colcon-common-extensions, python3-colcon-mixin, python3-rosdep, python3-vcstool, wget
+Filename: pool/main/r/ros-dev-tools/ros-dev-tools_1.0.3_all.deb
+SHA512: e682b612d08de8bdfb6d88e5c10ecd515fe449c4b061907e449df676fd16c9ca3e44613ce7f05b7634c45863ebad67f01b50a0f12ab047853d74dea2bc3c4f4f
+Size: 1756
+SHA256: 05503d1672ec3a9907c639b5e66952aa34a7e4e4cea849342eaec9d285247db6
+SHA1: 4f474514836b54f15f1f344149377c5ced76b73b
+MD5sum: bb08410fd02713d31ae2cae3ad1869e7
+Description: Developer Tools for ROS
+ Variant which includes packages generally useful during ROS development.
+Homepage: https://github.com/ros-infrastructure/infra-variants
+Multi-Arch: foreign
+
+Package: ros2-apt-source
+Priority: important
+Section: misc
+Installed-Size: 18
+Maintainer: Open Robotics Infrastructure <infrastructure@openrobotics.org>
+Architecture: all
+Source: ros-apt-source
+Version: 1.3.0~jammy
+Conflicts: ros2-testing-apt-source
+Filename: pool/main/r/ros-apt-source/ros2-apt-source_1.3.0~jammy_all.deb
+SHA512: dae3b843e954beecb2d84745bc54e34d84de63a4be233fd0da4042f6ba57ea3acdaa38960f653d33b1bf1b36f3b14e9560ac6068d35a5b3a71b9f9306b157ff1
+Size: 4538
+SHA256: 110b9a462d55252decb8b7c816f61c2ba0d9890ce5fb93ac504e97cae5860d76
+SHA1: 2b12afd0eb1218d177e0b07d94fee4331e5f740a
+MD5sum: 48eda990023110db2ce3d5519e4f6076
+Description: Source and key configuration for the ROS 2 apt repository.
+ This package configures sources for the ROS 2 repo.
+Multi-Arch: foreign
+
+Package: ros2-testing-apt-source
+Priority: important
+Section: misc
+Installed-Size: 18
+Maintainer: Open Robotics Infrastructure <infrastructure@openrobotics.org>
+Architecture: all
+Source: ros-apt-source
+Version: 1.3.0~jammy
+Conflicts: ros2-apt-source
+Filename: pool/main/r/ros-apt-source/ros2-testing-apt-source_1.3.0~jammy_all.deb
+SHA512: 04bb0022f01b55d8292e62d8e08157883ef3917a6ecb187d4b5a84f261b1751a7e55876279bfab82925fb9e7519595886a94f45e6f28a9abcbe10851498548dd
+Size: 4562
+SHA256: 2a872d898ca19abd6d7bcda2d75e455a2213c801696f99f3ad1dbc663e07da03
+SHA1: f106179cec6ba82d0b58a0b570afa8d0e1244786
+MD5sum: bad83340deb83df97436fff027ef28ae
+Description: Source and key configuration for the ROS 2 testing apt repository.
+ This package configures sources for the ROS  2 testing repo.
+Multi-Arch: foreign
+
+Package: ruby-gz-math6
+Priority: optional
+Section: oldlibs
+Installed-Size: 10
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: ignition-math6
+Version: 6.16.0-1~jammy
+Depends: ruby-ignition-math6
+Filename: pool/main/i/ignition-math6/ruby-gz-math6_6.16.0-1~jammy_all.deb
+SHA512: aa01fe3fafbcaae9b2477847e77c999bf73d861050371257bf1baaf4192559c6f85c65d6ac961eb05a24120db4411703133a6bd2cdd64cd12c13af5e32a06fe2
+Size: 2772
+SHA256: 7d6a165725543bbd5a1a6cb7e96069b8a7172ce93aa50313ff6b30d58363b31f
+SHA1: 41617a5101e07f3671610d47a8e1788e9bc4fb44
+MD5sum: a7c8e80f82f8b69bcfef0e18fdbc49e8
+Description: transitional package
+ It's recommended to use the gz packages going forward.
+Homepage: https://github.com/gazebosim/gz-math
+
+Package: sdformat12-doc
+Priority: optional
+Section: doc
+Installed-Size: 10134
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: sdformat12
+Version: 12.9.0-1~jammy
+Replaces: sdformat-doc (<= 12.3.0+ds-2~), sdformat6-sdf
+Depends: libjs-jquery
+Breaks: sdformat-doc (<= 12.3.0+ds-2~), sdformat6-doc
+Filename: pool/main/s/sdformat12/sdformat12-doc_12.9.0-1~jammy_all.deb
+SHA512: 210b8a3983ab7264e5034b3804e4953a9dd9d3693c390cc1dc23dbf82112c35cd7f89de73274a56ad92dd270614113cc16fb12cd1c9012c32f65fec841e040bc
+Size: 496420
+SHA256: 7d96077e7d02d84f60836a884842f34e9d141c2ffe57dc4a2b5b3e8acbffeeb6
+SHA1: a14ad0795a2f48b6e0582c8360d23dc9dfce731a
+MD5sum: 4525bfc1ccd2d93cf0dc0267eab93a0c
+Description: Simulation Description Format (SDF) parser - Documentation
+ SDF is an XML file format that describes environments, objects, and robots
+ in a manner suitable for robotic applications. SDF is capable of representing
+ and describing different physic engines, lighting properties, terrain, static
+ or dynamic objects, and articulated robots with various sensors, and acutators.
+ The format of SDF is also described by XML, which facilitates updates and
+ allows conversion from previous versions. A parser is also contained within
+ this package that reads SDF files and returns a C++ interface.
+ .
+ This package contains the program documentation
+Homepage: http://sdformat.org
+Multi-Arch: foreign
+
+Package: sdformat12-sdf
+Priority: optional
+Section: libdevel
+Installed-Size: 2861
+Maintainer: Jose Luis Rivero <jrivero@osrfoundation.org>
+Architecture: all
+Source: sdformat12
+Version: 12.9.0-1~jammy
+Replaces: sdformat-sdf (<= 12.3.0+ds-2~), sdformat6-sdf
+Breaks: sdformat-sdf (<= 12.3.0+ds-2~), sdformat6-sdf
+Filename: pool/main/s/sdformat12/sdformat12-sdf_12.9.0-1~jammy_all.deb
+SHA512: 7f376d2ee6d17691120d5632f2d7c06c28e176e66e89281a9c368a4c2e569fbbb47f2b572d008e19849b95532acebabe90c29445121b1aeab25bb07a62414d3d
+Size: 65544
+SHA256: 31046e5a70f975b0b72ec7c656006c2d9d284e7483a9e0c06642cd8f5b158f85
+SHA1: cd0d3688fe59e0b5e743a4e77680bbbb54e5992d
+MD5sum: 7b7a5fe231a704cf45b6741751fa374c
+Description: Simulation Description Format (SDF) parser - SDF files
+ SDF is an XML file format that describes environments, objects, and robots
+ in a manner suitable for robotic applications. SDF is capable of representing
+ and describing different physic engines, lighting properties, terrain, static
+ or dynamic objects, and articulated robots with various sensors, and acutators.
+ The format of SDF is also described by XML, which facilitates updates and
+ allows conversion from previous versions. A parser is also contained within
+ this package that reads SDF files and returns a C++ interface.
+ .
+ This package contains SDF (Simulation Description Format) XML files needed by
+ the libsdformat.
+Homepage: http://sdformat.org
+Multi-Arch: foreign
+

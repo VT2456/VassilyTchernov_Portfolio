@@ -1,0 +1,75 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: ROS
+Label: ROS jammy
+Suite: jammy
+Codename: jammy
+Date: Mon, 16 Nov 2026 17:41:16 UTC
+Architectures: i386 amd64 arm64 armhf
+Components: main
+Description: ROS jammy Debian Repository
+MD5Sum:
+ d2a923a153a46795f8ba97b3fc72ee5c 160186 main/binary-i386/Packages
+ 4a39daf6f01ee74fd291ce061c32fc86 45519 main/binary-i386/Packages.gz
+ ba1f11e611741566ab55f819d4a3c2fd 120 main/binary-i386/Release
+ 3bffeb13fbcdbfe3f38e6f9509b93202 7284333 main/binary-amd64/Packages
+ aee9431f9d5af3a34d8ce5ba33acdda3 1873068 main/binary-amd64/Packages.gz
+ 6e8bf3a6440d38bb57959b4c19d096c4 121 main/binary-amd64/Release
+ 477c182a99507931f83aed20c299f7b9 7091614 main/binary-arm64/Packages
+ 0075bf71374718e7a468beb87776238f 1828443 main/binary-arm64/Packages.gz
+ 563a4ab46cef71ecdb2b7c0740dc43bd 121 main/binary-arm64/Release
+ 0165d7c4ee51c3b7f52720fc6a615992 314980 main/binary-armhf/Packages
+ aa3a8236896bf2f2c035dfe53e170f9b 79901 main/binary-armhf/Packages.gz
+ e9a47499ea44d093cc7dd15b4a26e575 121 main/binary-armhf/Release
+ e21c024120996beb935fabeb416be655 8494723 main/source/Sources
+ 0981fc2949ebdb249d9a2d6027039140 1904154 main/source/Sources.gz
+ 0a8ec707b8f50ce94af110bc555e9eb8 122 main/source/Release
+SHA1:
+ c8bb4b4fa69d31f6800a0f9b79ae80455b1c64d5 160186 main/binary-i386/Packages
+ 9cc950a5f376a3b5c015cca203c8a1fd59470cfc 45519 main/binary-i386/Packages.gz
+ e886c1302d26b87938f6d2667ba0d93523e8efe3 120 main/binary-i386/Release
+ 84343af7481a8f580949252fbb40106ea606cc29 7284333 main/binary-amd64/Packages
+ 62c488396a3bd0d0e655b009e817c446ed924b48 1873068 main/binary-amd64/Packages.gz
+ 367a20b24f8337712b48334accae39c216b9d42f 121 main/binary-amd64/Release
+ 1e42cfbe6cdc8438f864faef62178a77c6dcbd68 7091614 main/binary-arm64/Packages
+ 9e45a004daf5a080f9fc2142dbe631d400393923 1828443 main/binary-arm64/Packages.gz
+ 2805dca4987de69b08848a4eb0ca50be54de3f74 121 main/binary-arm64/Release
+ fe265238ed7f8c22b6bd67d3bc5f47dbf24eca8b 314980 main/binary-armhf/Packages
+ 045e942ff3f08942da460ec88d111d5badd8045b 79901 main/binary-armhf/Packages.gz
+ e37058c5f50a596b22bd4f7139b49679672e4c7d 121 main/binary-armhf/Release
+ c193942716a36c1e2d6aedc9d4fb13fee36bbd3b 8494723 main/source/Sources
+ 6b9a8baf4cd64fd6273b506b5d57b33e679d78eb 1904154 main/source/Sources.gz
+ db13ce961fc3462051066b1a6567684654e9ca7a 122 main/source/Release
+SHA256:
+ e2273ba58415659ab596faf67f169c249515f7b6c995d7ef6baeeed8708f03e5 160186 main/binary-i386/Packages
+ 8a8285d995733a1f2465868b7d058203f40dff33095301d62bdbda9717f7e939 45519 main/binary-i386/Packages.gz
+ ed9747c99bc6fa576f109f04fe4295a09771a968cec1db43732deb53b1077d93 120 main/binary-i386/Release
+ 5733a4490e46142191a66359fd141af9e617f57c17d077e15d9d2d285cb90d1e 7284333 main/binary-amd64/Packages
+ fcfae612932a8f7532169b8799e76bba92baf3ce24c7a523342ad2e4d8e1f898 1873068 main/binary-amd64/Packages.gz
+ c13e1ac9d7ddd9cd7cddfb00ba9c11d0b35df12238fd8a57a6bc90081e130040 121 main/binary-amd64/Release
+ 838cd7644e9d2d7700001bfc4a7b1f61e8218a413e7279d858c9ddce2eb24b7b 7091614 main/binary-arm64/Packages
+ 00c654a5d55f02691e7b5a6d12e25a1575506f69c3b6a4835bf49c0bbbf576f3 1828443 main/binary-arm64/Packages.gz
+ f4ddc894abcd1d7cf0d51dc922a0e63ef8c9e166d65d31c265077eb93a2b0664 121 main/binary-arm64/Release
+ 3360cc989a961f350b21912b328c5d900c686ec0734a26a3dadd701d85571350 314980 main/binary-armhf/Packages
+ 58b1c1e3c6bcd5710c95da88fb2cb0210712ef70132ad75ae76ea3dd0db02969 79901 main/binary-armhf/Packages.gz
+ d3c9438e07d98a88e9151e1370df1303f4a967cf6ac8431a017534aa8acbf903 121 main/binary-armhf/Release
+ 0f6918c08a97bc5b32cd8661b1234c8a18978908d5e534d213372e61005a7a77 8494723 main/source/Sources
+ f64983b8f55574f0dbf6707412d97785094ff387f45d3080f376a8a60221c1ce 1904154 main/source/Sources.gz
+ 16c8aa39d5f1fd06187ab4f09a1506bae39c6f35c5769e9a5e8f730c93db3603 122 main/source/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEwc9uMea63ohosXK09C7W+6sXxlQFAmr7QDwACgkQ9C7W+6sX
+xlRijQ//XKBizjlWBBjJh0CsIsXuhM/QwnSK4yQVg96nZhOWmzbXaNhxqHeUvhkN
+nB+tYGDuH97g/5nNYILXkAVghRx6AS0BBJJTZdbj/57EiQWcySZIxWVM9wpARBTM
+5t566Zn/DBIcX5oJstoAQR/0+UtVAXFN8uS2fhavcZqGyzgtpLZJMijIaOhDYlDJ
+w1Kn1hFVtni/aBEWIke0nuR4Ju24YM3iz5s0HquwDkdBHVG2jXKDvh0+MGyL7zTx
+RTKnNVhndcZ/adkLtNiWsZfDev4ih8DRYYzLFp043Q/C8ziVQ3w5HdaHlvzDIBDg
+BS0JBgNyfJ140Oj2TlOL66g1tuOT2JbQBNGv5OEO7UiaX476i4/cO/I5dZ6IRMzo
+yQC6EPzy/bNmHXvXRAok/eLKWTTqAS9pGwdiDPzjl0tZccCQ6p42z5JDjUa3Day3
+oekUT7SWXeSmPLZP90AFzUpSY++g11u/7+H6eO4CabQG2xgMV+qJzKD73pyMgaAW
+Z+kTxlEHyTHHYuXvD6gJ9jgUvyGKTRwDl3JbNFOxZzrBLccVk7/KNC2Cq3z+wjnM
+PfBsEuuPh6l2saIXhySbNevdx5PSyF0EZFg+3xlyNhknwPTTZfNX2Z8kJfys3ROC
+9zxiQCeKIX5xKxEZfz0u4rClGQ5U7heLI2uozU4G1I6PQ0CQ9Ds=
+=toF8
+-----END PGP SIGNATURE-----
