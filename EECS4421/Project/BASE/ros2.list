@@ -1,1 +1,0 @@
-deb [arch=amd64 signed-by=BASE/ros.key]http://packages.ros.org/ros2/ubuntujammymain
