@@ -34,7 +34,7 @@ export const PROFILE = {
   "heroBgImage": "media/a3cc1d_9015d139b2bd41509080e41594cfd480f000.jpg",
   "heroBgVideo": "media/hero_bg.mp4",
   "portraitImage": "media/a3cc1d_1b52f92fddab4daaa9660840ef4bedea~mv2.jpg",
-  "resumeUrl": `${import.meta.env.BASE_URL}media/Vassily_Tchernov_Resume.pdf`,
+  "resumeUrl": "https://raw.githubusercontent.com/VT2456/VassilyTchernov_Portfolio/main/public/media/Vassily_Tchernov_Resume.pdf",
   "email": "vassilytchernov@gmail.com",
   "emailUrl": "mailto:vassilytchernov@gmail.com",
   "linkedin": "https://www.linkedin.com/in/vassily-tchernov",
