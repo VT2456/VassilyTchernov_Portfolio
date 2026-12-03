@@ -93,7 +93,7 @@ export default function App() {
   const [page, setPage] = useState<Page>(getPage);
 
   const [activeFilter, setActiveFilter] =
-    useState<FilterOption>('All');
+    useState<FilterOption>('Featured');
 
   const [selectedProject, setSelectedProject] =
     useState<Project | null>(null);
