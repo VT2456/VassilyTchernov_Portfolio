@@ -128,8 +128,12 @@ export default function App() {
                 <div className="text-xs text-[#9FB3FF] mt-0.5">Documented Engineering Builds</div>
               </div>
               <div>
-                <div className="font-display text-2xl font-semibold text-white tabular-nums">4</div>
-                <div className="text-xs text-[#9FB3FF] mt-0.5">Hardware, Power, VLSI & Robotics</div>
+                <div className="font-display text-2xl font-semibold text-white">
+                  {PROFILE.expectedGraduation}
+                </div>
+                <div className="text-xs text-[#9FB3FF] mt-0.5">
+                  Expected Graduation
+                </div>
               </div>
               <div>
                 <div className="font-display text-2xl font-semibold text-white">York University</div>
