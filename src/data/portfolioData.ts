@@ -156,12 +156,12 @@ export const PROJECTS: Project[] = [
       {
         "src": "media/robotic_tracking_hardware.png",
         "caption": "Physical Kinova Gen3 arm with the Logitech C270 webcam held in the gripper.",
-        "originalUrl": "https://vt2456.github.io/vt2456.github.io/media/robotic_tracking_hardware.png"
+        "originalUrl": "https://vt2456.github.io/media/robotic_tracking_hardware.png"
       },
       {
         "src": "media/robotic_tracking_gazebo.jpg",
         "caption": "Gazebo simulation showing operator-selected ArUco target switching and live tracking error.",
-        "originalUrl": "https://vt2456.github.io/vt2456.github.io/media/robotic_tracking_gazebo.jpg"
+        "originalUrl": "https://vt2456.github.io/media/robotic_tracking_gazebo.jpg"
       },
       {
         "src": "media/a3cc1d_1144c9fe7df34698bdfae973b1075ed6~mv2.png",
