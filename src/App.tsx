@@ -55,13 +55,17 @@ const FILTER_OPTIONS: {
   label: string;
   value: FilterOption;
 }[] = [
-  {
-    label: `All Projects (${PROJECTS.length})`,
-    value: 'All',
-  },
+const FILTER_OPTIONS: {
+  label: string;
+  value: FilterOption;
+}[] = [
   {
     label: 'Featured',
     value: 'Featured',
+  },
+  {
+    label: `All Projects (${PROJECTS.length})`,
+    value: 'All',
   },
   {
     label: 'Power & Signals',
