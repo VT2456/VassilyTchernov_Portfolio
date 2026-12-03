@@ -29,7 +29,7 @@ export interface Project {
 export const PROFILE = {
   "name": "Vassily Tchernov",
   "expectedGraduation": "April 2027",
-  "heroSubtitle": "Full design process, from simulation to lab testing. Watch demos, inspect schematics, and see what broke along the way.",
+  "heroSubtitle": "Electrical Engineering student specializing in hardware design, power systems, and embedded control. My projects span circuit design, simulation, physical prototyping, and laboratory validation.",
   "heroImage": "media/a3cc1d_229614b0346f4516926fc1ab5a086722~mv2.png",
   "heroBgImage": "media/a3cc1d_9015d139b2bd41509080e41594cfd480f000.jpg",
   "heroBgVideo": "media/hero_bg.mp4",
