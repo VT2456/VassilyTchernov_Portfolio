@@ -36,7 +36,7 @@ export const PROFILE = {
   "portraitImage": "media/a3cc1d_1b52f92fddab4daaa9660840ef4bedea~mv2.jpg",
   "resumeUrl": "media/VassilyTchernov_Resume.pdf",
   "email": "vassilytchernov@gmail.com",
-  "emailUrl": "mailto:vassilytchernov@gmail.com",
+  "emailUrl": "https://mail.google.com/mail/?view=cm&fs=1&to=vassilytchernov@gmail.com",
   "linkedin": "https://www.linkedin.com/in/vassily-tchernov",
   "linkedinLabel": "www.linkedin.com/in/vassily-tchernov",
   "location": "Toronto, Canada",
