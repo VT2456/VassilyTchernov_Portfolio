@@ -11,17 +11,11 @@ import {
 import { Navbar } from './components/Navbar';
 import { SafeImage } from './components/SafeImage';
 import { ProjectModal } from './components/ProjectModal';
-
-import {
-  PROFILE,
-  PROJECTS,
+import { PROFILE, PROJECTS } from './data/portfolioData';
+import type {
   Project,
   ProjectCategory,
 } from './data/portfolioData';
-
-// ======================================================
-// PAGE ROUTING
-// ======================================================
 
 type Page = 'home' | 'about' | 'projects' | 'contact';
 
@@ -33,21 +27,14 @@ function getPage(): Page {
   switch (hash) {
     case 'about':
       return 'about';
-
     case 'projects':
       return 'projects';
-
     case 'contact':
       return 'contact';
-
     default:
       return 'home';
   }
 }
-
-// ======================================================
-// PROJECT FILTERS
-// ======================================================
 
 type FilterOption = 'All' | 'Featured' | ProjectCategory;
 
@@ -55,39 +42,13 @@ const FILTER_OPTIONS: {
   label: string;
   value: FilterOption;
 }[] = [
-const FILTER_OPTIONS: {
-  label: string;
-  value: FilterOption;
-}[] = [
-  {
-    label: 'Featured',
-    value: 'Featured',
-  },
-  {
-    label: `All Projects (${PROJECTS.length})`,
-    value: 'All',
-  },
-  {
-    label: 'Power & Signals',
-    value: 'Power & Signals',
-  },
-  {
-    label: 'Robotics & Embedded',
-    value: 'Robotics & Embedded',
-  },
-  {
-    label: 'Hardware & PCB',
-    value: 'Hardware & PCB',
-  },
-  {
-    label: 'Analog & VLSI',
-    value: 'Analog & VLSI',
-  },
+  { label: 'Featured', value: 'Featured' },
+  { label: `All Projects (${PROJECTS.length})`, value: 'All' },
+  { label: 'Power & Signals', value: 'Power & Signals' },
+  { label: 'Robotics & Embedded', value: 'Robotics & Embedded' },
+  { label: 'Hardware & PCB', value: 'Hardware & PCB' },
+  { label: 'Analog & VLSI', value: 'Analog & VLSI' },
 ];
-
-// ======================================================
-// MAIN APPLICATION
-// ======================================================
 
 export default function App() {
   const [page, setPage] = useState<Page>(getPage);
@@ -100,37 +61,22 @@ export default function App() {
 
   const [emailCopied, setEmailCopied] = useState(false);
 
-  // Handle page navigation and browser back/forward buttons.
   useEffect(() => {
     const handlePageChange = () => {
       setPage(getPage());
       setSelectedProject(null);
     };
 
-    window.addEventListener(
-      'hashchange',
-      handlePageChange
-    );
+    window.addEventListener('hashchange', handlePageChange);
 
     return () => {
-      window.removeEventListener(
-        'hashchange',
-        handlePageChange
-      );
+      window.removeEventListener('hashchange', handlePageChange);
     };
   }, []);
 
-  // Scroll to the top whenever a new page opens.
   useEffect(() => {
-    window.scrollTo({
-      top: 0,
-      left: 0,
-      behavior: 'instant',
-    });
-  }, [page]);
+    window.scrollTo(0, 0);
 
-  // Update browser tab title for each page.
-  useEffect(() => {
     const pageTitles: Record<Page, string> = {
       home: 'Electrical Engineering Portfolio',
       about: 'About',
@@ -138,11 +84,9 @@ export default function App() {
       contact: 'Contact',
     };
 
-    document.title =
-      `${PROFILE.name} — ${pageTitles[page]}`;
+    document.title = `${PROFILE.name} — ${pageTitles[page]}`;
   }, [page]);
 
-  // Filter the project collection.
   const filteredProjects = useMemo(() => {
     if (activeFilter === 'All') {
       return PROJECTS;
@@ -157,11 +101,9 @@ export default function App() {
     );
   }, [activeFilter]);
 
-  // Copy email address.
   const handleCopyEmail = async () => {
     try {
       await navigator.clipboard.writeText(PROFILE.email);
-
       setEmailCopied(true);
 
       setTimeout(() => {
@@ -174,26 +116,17 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F8F8FC] text-[#1A1C2A]">
-
-      {/* ==================================================
-          NAVIGATION
-      ================================================== */}
-
       <Navbar />
 
       <main className="flex-1 flex flex-col">
 
-        {/* ==================================================
-            HOME PAGE
-        ================================================== */}
+        {/* HOME PAGE */}
 
         {page === 'home' && (
           <section
             id="home-page"
             className="relative flex-1 bg-[#0E111E] text-white overflow-hidden flex items-center"
           >
-            {/* Background video */}
-
             <video
               autoPlay
               muted
@@ -208,8 +141,6 @@ export default function App() {
               />
             </video>
 
-            {/* Dark gradient overlay */}
-
             <div
               className="absolute inset-0 bg-gradient-to-br from-[#0E111E]/90 via-[#0E111E]/75 to-[#101836]/88 pointer-events-none"
               aria-hidden="true"
@@ -217,11 +148,7 @@ export default function App() {
 
             <div className="relative z-10 w-full max-w-6xl mx-auto px-6 py-16 lg:py-24">
 
-              {/* Main hero layout */}
-
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
-
-                {/* Introduction */}
 
                 <div className="lg:col-span-7 flex flex-col justify-center">
 
@@ -234,20 +161,15 @@ export default function App() {
                   </h1>
 
                   <p className="text-base sm:text-lg text-[#DCDEE9] leading-relaxed max-w-xl mb-8">
-                    Electrical Engineering student specializing
-                    in hardware design, power systems, and
-                    embedded control. My projects span circuit
-                    design, simulation, physical prototyping,
-                    and laboratory validation.
+                    {PROFILE.heroSubtitle}
                   </p>
-
-                  {/* Hero action buttons */}
 
                   <div className="flex flex-wrap items-center gap-3">
 
                     <a
                       href="#projects"
-                      className="inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium text-white bg-[#1044FA] rounded-lg hover:bg-[#0D36C9] transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                      onClick={() => setActiveFilter('Featured')}
+                      className="inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium text-white bg-[#1044FA] rounded-lg hover:bg-[#0D36C9] transition-colors duration-150 whitespace-nowrap shrink-0"
                     >
                       View Projects
                     </a>
@@ -256,13 +178,12 @@ export default function App() {
                       href={PROFILE.resumeUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white border border-white/25 rounded-lg hover:bg-white/10 transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                      className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white border border-white/25 rounded-lg hover:bg-white/10 transition-colors duration-150 whitespace-nowrap shrink-0"
                     >
                       <FileText
                         className="w-4 h-4"
                         aria-hidden="true"
                       />
-
                       <span>Resume</span>
                     </a>
 
@@ -274,14 +195,13 @@ export default function App() {
                         className="w-4 h-4"
                         aria-hidden="true"
                       />
-
                       <span>Contact</span>
                     </a>
 
                   </div>
                 </div>
 
-                {/* Featured PCB image */}
+                {/* FEATURED PCB */}
 
                 <div className="lg:col-span-5 flex">
 
@@ -311,11 +231,11 @@ export default function App() {
 
                       <div className="min-w-0">
 
-                        <p className="text-xs font-medium text-white truncate">
+                        <p className="text-xs font-medium text-white">
                           4-Layer RF Amplifier & Matching Network
                         </p>
 
-                        <p className="text-[11px] font-mono text-[#9FB3FF] truncate">
+                        <p className="text-[11px] font-mono text-[#9FB3FF]">
                           KiCad PCB · Inspect Case Study
                         </p>
 
@@ -332,66 +252,44 @@ export default function App() {
                 </div>
               </div>
 
-              {/* ==================================================
-                  HOMEPAGE SUMMARY
-              ================================================== */}
+              {/* HOMEPAGE STATISTICS */}
 
               <div className="mt-12 pt-8 border-t border-white/15 grid grid-cols-2 lg:grid-cols-4 gap-6">
 
-                {/* Project count */}
-
                 <div>
-
                   <div className="font-display text-2xl font-semibold text-white tabular-nums">
                     {PROJECTS.length}
                   </div>
-
                   <div className="text-xs text-[#9FB3FF] mt-0.5">
                     Documented Engineering Projects
                   </div>
-
                 </div>
 
-                {/* Graduation date */}
-
                 <div>
-
                   <div className="font-display text-2xl font-semibold text-white">
                     {PROFILE.expectedGraduation}
                   </div>
-
                   <div className="text-xs text-[#9FB3FF] mt-0.5">
                     Expected Graduation
                   </div>
-
                 </div>
 
-                {/* Education */}
-
                 <div>
-
                   <div className="font-display text-2xl font-semibold text-white">
                     {PROFILE.university}
                   </div>
-
                   <div className="text-xs text-[#9FB3FF] mt-0.5">
                     B.Eng. Electrical Engineering
                   </div>
-
                 </div>
 
-                {/* Location */}
-
                 <div>
-
                   <div className="font-display text-2xl font-semibold text-white">
                     {PROFILE.location}
                   </div>
-
                   <div className="text-xs text-[#9FB3FF] mt-0.5">
                     Seeking Full-Time EE Roles
                   </div>
-
                 </div>
 
               </div>
@@ -399,9 +297,7 @@ export default function App() {
           </section>
         )}
 
-        {/* ==================================================
-            PROJECTS PAGE
-        ================================================== */}
+        {/* PROJECTS PAGE */}
 
         {page === 'projects' && (
           <section
@@ -409,30 +305,25 @@ export default function App() {
             className="w-full max-w-6xl mx-auto px-6 py-16 lg:py-20"
           >
 
-            {/* Page heading */}
+            <div className="mb-10">
 
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+              <p className="font-mono text-xs uppercase tracking-wider text-[#4A5073] mb-2">
+                Engineering Portfolio
+              </p>
 
-              <div>
+              <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#1A1C2A]">
+                Projects
+              </h1>
 
-                <p className="font-mono text-xs uppercase tracking-wider text-[#4A5073] mb-2">
-                  Engineering Portfolio
-                </p>
+              <p className="text-[#4A5073] text-[15px] mt-2 max-w-2xl">
+                Select any project to inspect schematics,
+                simulation metrics, lab test results, and
+                hardware demonstration videos.
+              </p>
 
-                <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#1A1C2A]">
-                  Projects
-                </h1>
-
-                <p className="text-[#4A5073] text-[15px] mt-2 max-w-2xl">
-                  Select any project to inspect schematics,
-                  simulation metrics, lab test results, and
-                  hardware demonstration videos.
-                </p>
-
-              </div>
             </div>
 
-            {/* Category filters */}
+            {/* PROJECT FILTERS */}
 
             <div
               className="flex flex-wrap items-center gap-1 p-1 bg-[#ECEEF6] rounded-xl mb-10 w-fit max-w-full"
@@ -448,9 +339,7 @@ export default function App() {
                     key={opt.value}
                     type="button"
                     aria-pressed={active}
-                    onClick={() =>
-                      setActiveFilter(opt.value)
-                    }
+                    onClick={() => setActiveFilter(opt.value)}
                     className={`px-3.5 py-2 text-xs font-medium rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 ${
                       active
                         ? 'bg-white text-[#1A1C2A] shadow-sm'
@@ -464,14 +353,15 @@ export default function App() {
 
             </div>
 
-            {/* Project cards */}
+            {/* PROJECT CARDS */}
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
               {filteredProjects.map((project, index) => {
-
                 const isLeadFeature =
-                  activeFilter === 'All' && index === 0;
+                  (activeFilter === 'Featured' ||
+                    activeFilter === 'All') &&
+                  index === 0;
 
                 return (
                   <article
@@ -485,13 +375,9 @@ export default function App() {
 
                     <button
                       type="button"
-                      onClick={() =>
-                        setSelectedProject(project)
-                      }
+                      onClick={() => setSelectedProject(project)}
                       className="text-left flex-1 flex flex-col focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1044FA]"
                     >
-
-                      {/* Project image */}
 
                       <div
                         className={`w-full bg-white border-b border-[#DCDEE9] flex items-center justify-center p-4 overflow-hidden ${
@@ -508,8 +394,6 @@ export default function App() {
                         />
 
                       </div>
-
-                      {/* Project description */}
 
                       <div className="p-6 flex-1 flex flex-col w-full">
 
@@ -533,8 +417,6 @@ export default function App() {
                           {project.summary}
                         </p>
 
-                        {/* Case study links */}
-
                         <div className="pt-4 border-t border-[#ECEEF6] flex items-center justify-between gap-4 text-xs font-medium">
 
                           <span className="text-[#1044FA] inline-flex items-center gap-1">
@@ -553,35 +435,27 @@ export default function App() {
                             {(project.videoUrl ||
                               !!project.videos?.length) && (
                               <span className="inline-flex items-center gap-1">
-
                                 <Play
                                   className="w-3 h-3"
                                   aria-hidden="true"
                                 />
-
                                 Demo
-
                               </span>
                             )}
 
                             {project.reportUrl && (
                               <span className="inline-flex items-center gap-1">
-
                                 <FileText
                                   className="w-3 h-3"
                                   aria-hidden="true"
                                 />
-
                                 PDF
-
                               </span>
                             )}
 
                           </span>
-
                         </div>
                       </div>
-
                     </button>
                   </article>
                 );
@@ -591,9 +465,7 @@ export default function App() {
           </section>
         )}
 
-        {/* ==================================================
-            ABOUT PAGE
-        ================================================== */}
+        {/* ABOUT PAGE */}
 
         {page === 'about' && (
           <section
@@ -604,8 +476,6 @@ export default function App() {
             <div className="max-w-6xl mx-auto px-6 py-16 lg:py-20">
 
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-
-                {/* Portrait */}
 
                 <div className="lg:col-span-4">
 
@@ -622,16 +492,11 @@ export default function App() {
                   <div className="mt-4 text-xs font-mono text-[#4A5073] flex flex-wrap items-center gap-2">
 
                     <span>{PROFILE.location}</span>
-
                     <span aria-hidden="true">·</span>
-
                     <span>{PROFILE.university}</span>
 
                   </div>
-
                 </div>
-
-                {/* About information */}
 
                 <div className="lg:col-span-8">
 
@@ -647,15 +512,11 @@ export default function App() {
 
                     {PROFILE.aboutParagraphs.map(
                       (paragraph, index) => (
-                        <p key={index}>
-                          {paragraph}
-                        </p>
+                        <p key={index}>{paragraph}</p>
                       )
                     )}
 
                   </div>
-
-                  {/* Technical focus areas */}
 
                   <div className="mt-10 pt-8 border-t border-[#DCDEE9]">
 
@@ -682,12 +543,11 @@ export default function App() {
                     </div>
                   </div>
 
-                  {/* About action buttons */}
-
                   <div className="mt-10 flex flex-wrap gap-3">
 
                     <a
                       href="#projects"
+                      onClick={() => setActiveFilter('Featured')}
                       className="inline-flex items-center justify-center px-5 py-2.5 text-sm font-medium text-white bg-[#1044FA] rounded-lg hover:bg-[#0D36C9] transition-colors"
                     >
                       View Projects
@@ -699,35 +559,27 @@ export default function App() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-[#1A1C2A] border border-[#DCDEE9] rounded-lg hover:bg-[#EEF0F7] transition-colors"
                     >
-
                       <FileText
                         className="w-4 h-4"
                         aria-hidden="true"
                       />
-
                       Resume
-
                     </a>
 
                   </div>
-
                 </div>
               </div>
             </div>
           </section>
         )}
 
-        {/* ==================================================
-            CONTACT PAGE
-        ================================================== */}
+        {/* CONTACT PAGE */}
 
         {page === 'contact' && (
           <section
             id="contact-page"
             className="w-full max-w-6xl mx-auto px-6 py-16 lg:py-20"
           >
-
-            {/* Contact page heading */}
 
             <div className="mb-10">
 
@@ -746,8 +598,6 @@ export default function App() {
 
             </div>
 
-            {/* Contact information */}
-
             <div className="bg-[#FFFDFC] rounded-2xl border border-[#DCDEE9] p-8 md:p-12">
 
               <div className="max-w-2xl">
@@ -765,7 +615,7 @@ export default function App() {
 
                 <div className="space-y-4">
 
-                  {/* Email */}
+                  {/* EMAIL ADDRESS */}
 
                   <div className="flex flex-col gap-1">
 
@@ -784,7 +634,7 @@ export default function App() {
 
                   </div>
 
-                  {/* LinkedIn */}
+                  {/* LINKEDIN */}
 
                   <div className="flex flex-col gap-1">
 
@@ -803,7 +653,7 @@ export default function App() {
 
                   </div>
 
-                  {/* Location */}
+                  {/* LOCATION */}
 
                   <div className="flex flex-col gap-1">
 
@@ -820,7 +670,7 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Contact action buttons */}
+              {/* CONTACT BUTTONS */}
 
               <div className="mt-8 pt-8 border-t border-[#DCDEE9] flex flex-wrap items-center gap-3">
 
@@ -830,14 +680,11 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-[#1044FA] rounded-lg hover:bg-[#0D36C9] transition-colors whitespace-nowrap"
                 >
-
                   <Mail
                     className="w-4 h-4"
                     aria-hidden="true"
                   />
-
                   <span>Email</span>
-
                 </a>
 
                 <button
@@ -859,9 +706,7 @@ export default function App() {
                   )}
 
                   <span>
-                    {emailCopied
-                      ? 'Copied Email'
-                      : 'Copy Email'}
+                    {emailCopied ? 'Copied Email' : 'Copy Email'}
                   </span>
 
                 </button>
@@ -872,14 +717,11 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-medium text-[#1A1C2A] border border-[#DCDEE9] rounded-lg hover:bg-[#EEF0F7] transition-colors whitespace-nowrap"
                 >
-
                   <span>LinkedIn</span>
-
                   <ArrowUpRight
                     className="w-4 h-4"
                     aria-hidden="true"
                   />
-
                 </a>
 
                 <a
@@ -888,14 +730,11 @@ export default function App() {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 px-4 py-2.5 text-sm font-medium text-[#1A1C2A] border border-[#DCDEE9] rounded-lg hover:bg-[#EEF0F7] transition-colors whitespace-nowrap"
                 >
-
                   <FileText
                     className="w-4 h-4"
                     aria-hidden="true"
                   />
-
                   <span>Resume</span>
-
                 </a>
 
               </div>
@@ -905,9 +744,7 @@ export default function App() {
 
       </main>
 
-      {/* ==================================================
-          GLOBAL FOOTER
-      ================================================== */}
+      {/* FOOTER */}
 
       <footer className="border-t border-[#DCDEE9] bg-[#FFFDFC]">
 
@@ -927,70 +764,30 @@ export default function App() {
 
           <div className="flex flex-wrap items-center gap-5">
 
-            <a
-              href="#home"
-              aria-current={
-                page === 'home' ? 'page' : undefined
-              }
-              className={
-                page === 'home'
-                  ? 'text-[#1044FA] font-medium'
-                  : 'hover:text-[#1A1C2A]'
-              }
-            >
-              Home
-            </a>
-
-            <a
-              href="#about"
-              aria-current={
-                page === 'about' ? 'page' : undefined
-              }
-              className={
-                page === 'about'
-                  ? 'text-[#1044FA] font-medium'
-                  : 'hover:text-[#1A1C2A]'
-              }
-            >
-              About
-            </a>
-
-            <a
-              href="#projects"
-              aria-current={
-                page === 'projects' ? 'page' : undefined
-              }
-              className={
-                page === 'projects'
-                  ? 'text-[#1044FA] font-medium'
-                  : 'hover:text-[#1A1C2A]'
-              }
-            >
-              Projects
-            </a>
-
-            <a
-              href="#contact"
-              aria-current={
-                page === 'contact' ? 'page' : undefined
-              }
-              className={
-                page === 'contact'
-                  ? 'text-[#1044FA] font-medium'
-                  : 'hover:text-[#1A1C2A]'
-              }
-            >
-              Contact
-            </a>
+            {(['home', 'about', 'projects', 'contact'] as Page[]).map(
+              (item) => (
+                <a
+                  key={item}
+                  href={`#${item}`}
+                  aria-current={
+                    page === item ? 'page' : undefined
+                  }
+                  className={
+                    page === item
+                      ? 'text-[#1044FA] font-medium'
+                      : 'hover:text-[#1A1C2A]'
+                  }
+                >
+                  {item.charAt(0).toUpperCase() + item.slice(1)}
+                </a>
+              )
+            )}
 
           </div>
         </div>
-
       </footer>
 
-      {/* ==================================================
-          PROJECT CASE STUDY MODAL
-      ================================================== */}
+      {/* PROJECT MODAL */}
 
       <ProjectModal
         project={selectedProject}
