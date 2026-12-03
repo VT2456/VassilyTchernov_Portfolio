@@ -771,6 +771,8 @@ export default function App() {
 
                     <a
                       href={PROFILE.emailUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-sm sm:text-base text-[#1044FA] hover:underline break-all"
                     >
                       {PROFILE.email}
@@ -820,6 +822,8 @@ export default function App() {
 
                 <a
                   href={PROFILE.emailUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-[#1044FA] rounded-lg hover:bg-[#0D36C9] transition-colors whitespace-nowrap"
                 >
 
